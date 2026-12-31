@@ -1,0 +1,16 @@
+{
+  "scenario": "a5-verbatim-sh",
+  "run_id": "a5-verbatim-sh-20261229T084411Z",
+  "source_file": "docs/review-bundles/audio/cover-letters/a5-bug-report.txt:48-66",
+  "script_sha256": "0b437db1826c5f52d4651036372e019f48afe68f8c80b478ded9f3675d0a210e",
+  "uname_r": "7.4.0-vanilla-dbg",
+  "uname_v": "#dbg1.lunnen.16 SMP PREEMPT_DYNAMIC Mon Dec 28 11:58:16 UTC 2026",
+  "tainted_before": 0,
+  "tainted_after": 160,
+  "debug_locks_before": 1,
+  "debug_locks_after": 0,
+  "kasan_blocks_count": 1,
+  "oops_count": 1,
+  "wedged": true,
+  "note": "Exact verbatim 10-line POSIX /bin/sh script hit Window A (Not tainted KASAN slab-use-after-free in cx_auto_turn_eapd) at t=115.738s and Window B (NULL-deref Oops in cx_suspend) at t=116.492s, leaving sh in D-state."
+}

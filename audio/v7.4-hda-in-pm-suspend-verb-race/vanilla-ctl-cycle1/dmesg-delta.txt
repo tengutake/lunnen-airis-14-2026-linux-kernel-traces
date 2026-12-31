@@ -1,0 +1,3 @@
+[  568.180322] snd_hda_intel 0000:03:00.6: azx_get_response timeout, switching to polling mode: last cmd=0x01a35001
+[  569.182211] snd_hda_intel 0000:03:00.6: No response from codec, disabling MSI: last cmd=0x01a35001
+[  570.186213] snd_hda_intel 0000:03:00.6: azx_get_response timeout, switching to single_cmd mode: last cmd=0x01a35001

@@ -1,0 +1,200 @@
+[  101.367884] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  101.370470] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  101.370481] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  101.370486] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  101.370490] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  101.370494] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  101.370498] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  101.370502] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  101.386589] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input16
+[  101.388894] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input17
+[  101.620327] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  101.621459] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  101.621467] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  101.621470] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  101.621474] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  101.621477] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  101.621481] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  101.621484] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  101.628702] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input18
+[  101.629422] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input19
+[  101.845862] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  101.846865] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  101.846871] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  101.846874] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  101.846876] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  101.846878] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  101.846881] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  101.846883] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  101.855855] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input20
+[  101.856425] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input21
+[  102.066770] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  102.067855] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  102.067866] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  102.067869] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  102.067873] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  102.067875] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  102.067878] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  102.067881] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  102.077212] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input22
+[  102.077699] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input23
+[  102.283856] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  102.284974] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  102.284984] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  102.284988] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  102.284991] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  102.284993] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  102.284996] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  102.284999] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  102.293112] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input24
+[  102.293599] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input25
+[  102.495762] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  102.496853] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  102.496863] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  102.496868] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  102.496871] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  102.496873] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  102.496876] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  102.496879] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  102.507092] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input26
+[  102.508114] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input27
+[  102.724259] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  102.725474] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  102.725485] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  102.725489] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  102.725492] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  102.725494] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  102.725498] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  102.725500] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  102.732754] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input28
+[  102.734248] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input29
+[  102.950205] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  102.951283] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  102.951291] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  102.951295] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  102.951298] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  102.951301] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  102.951304] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  102.951307] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  102.961014] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input30
+[  102.961618] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input31
+[  103.169136] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  103.170241] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  103.170248] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  103.170251] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  103.170254] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  103.170257] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  103.170260] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  103.170263] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  103.178713] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input32
+[  103.179184] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input33
+[  103.393639] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  103.394615] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  103.394620] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  103.394623] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  103.394640] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  103.394642] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  103.394644] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  103.394647] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  103.400672] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input34
+[  103.401045] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input35
+[  103.615047] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  103.615986] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  103.615997] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  103.616001] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  103.616004] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  103.616007] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  103.616010] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  103.616013] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  103.622958] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input36
+[  103.623284] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input37
+[  103.845228] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  103.846497] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  103.846516] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  103.846524] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  103.846527] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  103.846529] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  103.846532] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  103.846535] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  103.854098] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input38
+[  103.854528] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input39
+[  104.068194] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  104.069295] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  104.069304] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  104.069306] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  104.069309] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  104.069310] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  104.069313] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  104.069315] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  104.077118] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input40
+[  104.077482] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input41
+[  104.290543] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  104.292940] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  104.292948] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  104.292951] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  104.292953] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  104.292955] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  104.292957] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  104.292959] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  104.299206] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input42
+[  104.299534] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input43
+[  104.512558] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  104.513674] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  104.513682] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  104.513685] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  104.513687] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  104.513691] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  104.513694] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  104.513697] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  104.519779] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input44
+[  104.520119] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input45
+[  104.743255] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  104.744192] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  104.744197] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  104.744200] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  104.744202] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  104.744204] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  104.744207] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  104.744209] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  104.751770] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input46
+[  104.752450] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input47
+[  104.974848] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  104.975922] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  104.975929] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  104.975933] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  104.975936] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  104.975938] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  104.975941] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  104.975945] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  104.982862] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input48
+[  104.983472] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input49
+[  105.208813] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  105.209989] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  105.209999] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  105.210003] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  105.210006] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  105.210009] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  105.210012] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  105.210015] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  105.218656] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input50
+[  105.219108] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input51
+[  105.420521] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  105.421852] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  105.421864] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  105.421870] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  105.421875] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  105.421878] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  105.421883] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  105.421889] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  105.429905] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input52
+[  105.430374] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input53
+[  105.646668] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  105.647759] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  105.647775] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  105.647780] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  105.647783] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  105.647786] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  105.647789] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  105.647792] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  105.655634] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input54
+[  105.656306] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input55

@@ -1,0 +1,190 @@
+{
+  "analysis": {
+    "azx_timeout_count": 2,
+    "boot_degradation_count": 2,
+    "boot_degradation_lines": [
+      "[  569.182211] snd_hda_intel 0000:03:00.6: No response from codec, disabling MSI: last cmd=0x01a35001",
+      "[  570.186213] snd_hda_intel 0000:03:00.6: azx_get_response timeout, switching to single_cmd mode: last cmd=0x01a35001"
+    ],
+    "dmesg_fault_lines": [
+      "[  568.180322] snd_hda_intel 0000:03:00.6: azx_get_response timeout, switching to polling mode: last cmd=0x01a35001",
+      "[  569.182211] snd_hda_intel 0000:03:00.6: No response from codec, disabling MSI: last cmd=0x01a35001",
+      "[  570.186213] snd_hda_intel 0000:03:00.6: azx_get_response timeout, switching to single_cmd mode: last cmd=0x01a35001"
+    ],
+    "dmesg_faults_count": 3,
+    "msi_disabled_count": 1,
+    "out_of_range_cmd_count": 0,
+    "pme_spurious_count": 0,
+    "single_cmd_count": 1
+  },
+  "arm": "both-auto",
+  "arm_status": [
+    {
+      "error": "",
+      "rc": 0,
+      "target": "codec autosuspend_delay_ms",
+      "value": "10"
+    },
+    {
+      "error": "",
+      "rc": 0,
+      "target": "codec control",
+      "value": "auto"
+    },
+    {
+      "error": "",
+      "rc": 0,
+      "target": "pci control",
+      "value": "auto"
+    }
+  ],
+  "autosuspend_ms": 10,
+  "codec_suspended_delta_ms": 3897,
+  "codec_suspended_ms_after": 524544,
+  "codec_suspended_ms_before": 520647,
+  "collection_status": "FAILED",
+  "cycles_completed": 1,
+  "cycles_requested": 50,
+  "debug_locks_after": 1,
+  "debug_locks_before": 1,
+  "dry_run": false,
+  "events_path": "/home/anonymous/tmp/scratch/lunnen/run/hda-suspend-verb-race-20261230T202351802225Z/events.jsonl",
+  "fault_reason": "cycle 1: dmesg faults; azx_get_response timeout; disabling MSI; single_cmd",
+  "ftrace_dump": {
+    "bytes": 195552,
+    "error": "",
+    "ok": true,
+    "rc": 0
+  },
+  "ftrace_setup": {
+    "errors": [],
+    "events": {
+      "azx_get_response": {
+        "error": "",
+        "kind": "kprobe",
+        "ok": true
+      },
+      "azx_runtime_suspend": {
+        "error": "",
+        "kind": "kprobe",
+        "ok": true
+      },
+      "hda:hda_get_response": {
+        "error": "",
+        "kind": "tracepoint",
+        "ok": true
+      },
+      "hda:hda_send_cmd": {
+        "error": "",
+        "kind": "tracepoint",
+        "ok": true
+      },
+      "hda:hda_unsol_event": {
+        "error": "",
+        "kind": "tracepoint",
+        "ok": true
+      },
+      "hda_call_codec_suspend": {
+        "error": "",
+        "kind": "kprobe",
+        "ok": true
+      },
+      "rpm:rpm_resume": {
+        "error": "",
+        "kind": "tracepoint",
+        "ok": true
+      },
+      "rpm:rpm_suspend": {
+        "error": "",
+        "kind": "tracepoint",
+        "ok": true
+      },
+      "snd_hdac_keep_power_up_entry": {
+        "error": "",
+        "kind": "kprobe",
+        "ok": true
+      },
+      "snd_hdac_keep_power_up_ret": {
+        "error": "",
+        "kind": "kprobe",
+        "ok": true
+      },
+      "snd_hdac_power_up_pm_entry": {
+        "error": "",
+        "kind": "kprobe",
+        "ok": true
+      },
+      "snd_hdac_power_up_pm_ret": {
+        "error": "",
+        "kind": "kprobe",
+        "ok": true
+      }
+    },
+    "ok": true,
+    "trace_dir": "/sys/kernel/tracing"
+  },
+  "ftrace_teardown": {
+    "errors": [],
+    "ok": true
+  },
+  "lockdep_present": true,
+  "ok": false,
+  "pci_suspended_delta_ms": 3468,
+  "pci_suspended_ms_after": 517062,
+  "pci_suspended_ms_before": 513594,
+  "preflight": {
+    "boot_degradation_count": 0,
+    "boot_degradation_lines": [],
+    "debug_locks_before": 1,
+    "lockdep_present": true,
+    "preflight_checks": [
+      {
+        "detail": "debug_locks is 1",
+        "name": "debug_locks",
+        "ok": true,
+        "required": true
+      },
+      {
+        "detail": "0 permanent HDA controller degradation lines",
+        "name": "boot_hda_degradation",
+        "ok": true,
+        "required": true
+      }
+    ],
+    "preflight_violations": [],
+    "tainted_before": 0,
+    "uname_r": "7.4.0-vanilla-dbg",
+    "uname_v": "#dbg1.lunnen.16 SMP PREEMPT_DYNAMIC Mon Dec 28 11:58:16 UTC 2026"
+  },
+  "run_dir": "/home/anonymous/tmp/scratch/lunnen/run/hda-suspend-verb-race-20261230T202351802225Z",
+  "run_id": "hda-suspend-verb-race-20261230T202351802225Z",
+  "scenario": "hda-suspend-verb-race",
+  "tainted_after": 0,
+  "tainted_before": 0,
+  "trace_path": "/home/anonymous/tmp/scratch/lunnen/run/hda-suspend-verb-race-20261230T202351802225Z/trace.jsonl",
+  "uname_r": "7.4.0-vanilla-dbg",
+  "uname_v": "#dbg1.lunnen.16 SMP PREEMPT_DYNAMIC Mon Dec 28 11:58:16 UTC 2026",
+  "verb_mode": "ctl",
+  "verdict": {
+    "ok": false,
+    "path": "/home/anonymous/tmp/scratch/lunnen/run/hda-suspend-verb-race-20261230T202351802225Z/verdict.json",
+    "violations": [
+      "hda_race_no_dmesg_faults: row 1/1 step 'hda_suspend_race' recorded error: cycle 1: dmesg faults; azx_get_response timeout; disabling MSI; single_cmd; worker recorded errors (worker_errors=1, worker_last_error='[Errno 5] Input/output error')",
+      "hda_race_boot_not_degraded: row 1/1 step 'hda_suspend_race' recorded error: cycle 1: dmesg faults; azx_get_response timeout; disabling MSI; single_cmd; worker recorded errors (worker_errors=1, worker_last_error='[Errno 5] Input/output error')",
+      "hda_race_no_azx_timeout: row 1/1 step 'hda_suspend_race' recorded error: cycle 1: dmesg faults; azx_get_response timeout; disabling MSI; single_cmd; worker recorded errors (worker_errors=1, worker_last_error='[Errno 5] Input/output error')",
+      "hda_race_no_msi_disabled: row 1/1 step 'hda_suspend_race' recorded error: cycle 1: dmesg faults; azx_get_response timeout; disabling MSI; single_cmd; worker recorded errors (worker_errors=1, worker_last_error='[Errno 5] Input/output error')",
+      "hda_race_no_single_cmd: row 1/1 step 'hda_suspend_race' recorded error: cycle 1: dmesg faults; azx_get_response timeout; disabling MSI; single_cmd; worker recorded errors (worker_errors=1, worker_last_error='[Errno 5] Input/output error')",
+      "hda_race_cycles_completed: row 1/1 step 'hda_suspend_race' recorded error: cycle 1: dmesg faults; azx_get_response timeout; disabling MSI; single_cmd; worker recorded errors (worker_errors=1, worker_last_error='[Errno 5] Input/output error')",
+      "hda_race_no_out_of_range_cmd: row 1/1 step 'hda_suspend_race' recorded error: cycle 1: dmesg faults; azx_get_response timeout; disabling MSI; single_cmd; worker recorded errors (worker_errors=1, worker_last_error='[Errno 5] Input/output error')",
+      "hda_race_worker_ops_positive: row 1/1 step 'hda_suspend_race' recorded error: cycle 1: dmesg faults; azx_get_response timeout; disabling MSI; single_cmd; worker recorded errors (worker_errors=1, worker_last_error='[Errno 5] Input/output error')",
+      "hda_race_worker_no_errors: row 1/1 step 'hda_suspend_race' recorded error: cycle 1: dmesg faults; azx_get_response timeout; disabling MSI; single_cmd; worker recorded errors (worker_errors=1, worker_last_error='[Errno 5] Input/output error')"
+    ]
+  },
+  "violations": [
+    "cycle 1: dmesg faults; azx_get_response timeout; disabling MSI; single_cmd",
+    "worker recorded errors (worker_errors=1, worker_last_error='[Errno 5] Input/output error')"
+  ],
+  "worker_errors": 1,
+  "worker_last_error": "[Errno 5] Input/output error",
+  "worker_ops": 4
+}

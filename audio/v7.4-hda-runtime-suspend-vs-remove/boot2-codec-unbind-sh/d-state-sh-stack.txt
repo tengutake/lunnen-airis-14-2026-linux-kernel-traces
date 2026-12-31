@@ -1,0 +1,17 @@
+[<0>] __pm_runtime_barrier+0x1d4/0x3f0
+[<0>] __pm_runtime_disable+0x27a/0x410
+[<0>] snd_hda_codec_cleanup_for_unbind+0x684/0xad0 [snd_hda_codec]
+[<0>] hda_codec_driver_remove+0x1c1/0x300 [snd_hda_codec]
+[<0>] device_remove+0x129/0x190
+[<0>] device_release_driver_internal+0x2d5/0x480
+[<0>] device_driver_detach+0x39/0x60
+[<0>] unbind_store+0xea/0x110
+[<0>] drv_attr_store+0x67/0xf0
+[<0>] sysfs_kf_write+0xe5/0x150
+[<0>] kernfs_fop_write_iter+0x398/0x570
+[<0>] vfs_write+0x54e/0x1120
+[<0>] ksys_write+0x101/0x240
+[<0>] __x64_sys_write+0x72/0xd0
+[<0>] x64_sys_call+0x656/0x23d0
+[<0>] do_syscall_64+0xe9/0x690
+[<0>] entry_SYSCALL_64_after_hwframe+0x76/0x7e

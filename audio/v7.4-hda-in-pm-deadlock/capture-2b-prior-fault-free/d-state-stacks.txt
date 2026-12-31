@@ -1,0 +1,73 @@
+=== [a4_rebind_hwdep] pid=124 tid=124 stat=D comm=kworker/u64:2+events_unbound ===
+[<0>] worker_thread+0x573/0x1020
+[<0>] kthread+0x371/0x470
+[<0>] ret_from_fork+0x79c/0x9d0
+[<0>] ret_from_fork_asm+0x1a/0x30
+
+=== [a4_rebind_hwdep] pid=12795 tid=12797 stat=DNl comm=Thread-1 (_hamm ===
+[<0>] rpm_resume+0x4e2/0x12b0
+[<0>] __pm_runtime_resume+0x70/0x120
+[<0>] snd_hdac_power_up_pm+0x7c/0xa0 [snd_hda_core]
+[<0>] codec_exec_verb+0x86/0x350 [snd_hda_codec]
+[<0>] snd_hdac_codec_read+0xad/0x1b0 [snd_hda_core]
+[<0>] hda_hwdep_ioctl+0x1d8/0x260 [snd_hda_codec]
+[<0>] snd_hwdep_ioctl+0x188/0x390 [snd_hwdep]
+[<0>] __x64_sys_ioctl+0x147/0x1e0
+[<0>] x64_sys_call+0x281/0x23d0
+[<0>] do_syscall_64+0xe9/0x690
+[<0>] entry_SYSCALL_64_after_hwframe+0x76/0x7e
+
+=== [a4_rebind_hwdep] pid=12795 tid=12798 stat=DNl comm=Thread-2 (_hamm ===
+[<0>] rpm_resume+0x4e2/0x12b0
+[<0>] __pm_runtime_resume+0x70/0x120
+[<0>] snd_hdac_power_up_pm+0x7c/0xa0 [snd_hda_core]
+[<0>] codec_exec_verb+0x86/0x350 [snd_hda_codec]
+[<0>] snd_hdac_codec_write+0xba/0x200 [snd_hda_core]
+[<0>] cx_auto_turn_eapd+0x10f/0x180 [snd_hda_codec_conexant]
+[<0>] cx_auto_vmaster_hook+0x82/0xe0 [snd_hda_codec_conexant]
+[<0>] vmaster_hook+0x54/0xa0 [snd_hda_codec]
+[<0>] snd_ctl_sync_vmaster+0x157/0x2c0 [snd]
+[<0>] snd_hda_sync_vmaster_hook+0x125/0x1d0 [snd_hda_codec]
+[<0>] snd_hda_gen_init+0x14ab/0x2530 [snd_hda_codec_generic]
+[<0>] cx_init+0x46/0x300 [snd_hda_codec_conexant]
+[<0>] hda_call_codec_resume+0x5ed/0x7d0 [snd_hda_codec]
+[<0>] hda_codec_runtime_resume+0x7c/0x170 [snd_hda_codec]
+[<0>] __rpm_callback+0xb2/0x3d0
+[<0>] rpm_callback+0x106/0x190
+[<0>] rpm_resume+0xb88/0x12b0
+[<0>] __pm_runtime_resume+0x70/0x120
+[<0>] snd_hdac_power_up_pm+0x7c/0xa0 [snd_hda_core]
+[<0>] codec_exec_verb+0x86/0x350 [snd_hda_codec]
+[<0>] snd_hdac_codec_read+0xad/0x1b0 [snd_hda_core]
+[<0>] hda_hwdep_ioctl+0x1d8/0x260 [snd_hda_codec]
+[<0>] snd_hwdep_ioctl+0x188/0x390 [snd_hwdep]
+[<0>] __x64_sys_ioctl+0x147/0x1e0
+[<0>] x64_sys_call+0x281/0x23d0
+[<0>] do_syscall_64+0xe9/0x690
+[<0>] entry_SYSCALL_64_after_hwframe+0x76/0x7e
+
+=== [a4_rebind_hwdep] pid=12795 tid=12799 stat=DNl comm=Thread-3 (_hamm ===
+[<0>] rpm_resume+0x4e2/0x12b0
+[<0>] __pm_runtime_resume+0x70/0x120
+[<0>] snd_hdac_power_up_pm+0x7c/0xa0 [snd_hda_core]
+[<0>] codec_exec_verb+0x86/0x350 [snd_hda_codec]
+[<0>] snd_hdac_codec_read+0xad/0x1b0 [snd_hda_core]
+[<0>] hda_hwdep_ioctl+0x1d8/0x260 [snd_hda_codec]
+[<0>] snd_hwdep_ioctl+0x188/0x390 [snd_hwdep]
+[<0>] __x64_sys_ioctl+0x147/0x1e0
+[<0>] x64_sys_call+0x281/0x23d0
+[<0>] do_syscall_64+0xe9/0x690
+[<0>] entry_SYSCALL_64_after_hwframe+0x76/0x7e
+
+=== [a4_rebind_hwdep] pid=12795 tid=12800 stat=DNl comm=Thread-4 (_hamm ===
+[<0>] rpm_resume+0x4e2/0x12b0
+[<0>] __pm_runtime_resume+0x70/0x120
+[<0>] snd_hdac_power_up_pm+0x7c/0xa0 [snd_hda_core]
+[<0>] codec_exec_verb+0x86/0x350 [snd_hda_codec]
+[<0>] snd_hdac_codec_read+0xad/0x1b0 [snd_hda_core]
+[<0>] hda_hwdep_ioctl+0x1d8/0x260 [snd_hda_codec]
+[<0>] snd_hwdep_ioctl+0x188/0x390 [snd_hwdep]
+[<0>] __x64_sys_ioctl+0x147/0x1e0
+[<0>] x64_sys_call+0x281/0x23d0
+[<0>] do_syscall_64+0xe9/0x690
+[<0>] entry_SYSCALL_64_after_hwframe+0x76/0x7e

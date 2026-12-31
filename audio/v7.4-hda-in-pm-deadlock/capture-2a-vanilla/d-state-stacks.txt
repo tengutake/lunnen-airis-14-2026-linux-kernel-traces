@@ -1,0 +1,30 @@
+=== [a4_rebind_hwdep] pid=12338 tid=12338 stat=D comm=kworker/u64:10+events_unbound ===
+
+
+=== [a4_rebind_hwdep] pid=13454 tid=13454 stat=DN comm=sh ===
+[<0>] rpm_resume+0x4e2/0x12b0
+[<0>] __pm_runtime_resume+0x70/0x120
+[<0>] snd_hdac_power_up_pm+0x7c/0xa0 [snd_hda_core]
+[<0>] codec_exec_verb+0x86/0x350 [snd_hda_codec]
+[<0>] snd_hdac_codec_write+0xba/0x200 [snd_hda_core]
+[<0>] snd_hda_codec_set_power_to_all+0xf9/0x2d0 [snd_hda_codec]
+[<0>] cx_set_power_state+0x76/0xe0 [snd_hda_codec_conexant]
+[<0>] hda_set_power_state+0x153/0x2d0 [snd_hda_codec]
+[<0>] hda_call_codec_resume+0xf0/0x7d0 [snd_hda_codec]
+[<0>] hda_codec_runtime_resume+0x7c/0x170 [snd_hda_codec]
+[<0>] __rpm_callback+0xb2/0x3d0
+[<0>] rpm_callback+0x106/0x190
+[<0>] rpm_resume+0xb88/0x12b0
+[<0>] __pm_runtime_resume+0x70/0x120
+[<0>] device_release_driver_internal+0x120/0x480
+[<0>] device_driver_detach+0x39/0x60
+[<0>] unbind_store+0xea/0x110
+[<0>] drv_attr_store+0x67/0xf0
+[<0>] sysfs_kf_write+0xe5/0x150
+[<0>] kernfs_fop_write_iter+0x398/0x570
+[<0>] vfs_write+0x54e/0x1120
+[<0>] ksys_write+0x101/0x240
+[<0>] __x64_sys_write+0x72/0xd0
+[<0>] x64_sys_call+0x656/0x23d0
+[<0>] do_syscall_64+0xe9/0x690
+[<0>] entry_SYSCALL_64_after_hwframe+0x76/0x7e

@@ -1,0 +1,21 @@
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 9/9   #P:16
+#
+#                                _-----=> irqs-off/BH-disabled
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| / _-=> migrate-disable
+#                              |||| /     delay
+#           TASK-PID     CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |         |   |||||     |         |
+              sh-13454   [004] .....   162.377836: a4_resume: (hda_call_codec_resume+0x0/0x7d0 [snd_hda_codec]) codec=0xffff8881db798000
+              sh-13454   [004] .....   162.377846: a4_up_pm: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core]) codec=0xffff8881db798000
+              sh-13454   [004] .....   162.377849: a4_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm) ret=0
+ Thread-4 (_hamm-13396   [005] .....   162.379551: a4_dn_pm: (snd_hdac_power_down_pm+0x0/0xf0 [snd_hda_core]) codec=0xffff8881db798000
+ Thread-2 (_hamm-13394   [005] .....   162.379677: a4_dn_pm: (snd_hdac_power_down_pm+0x0/0xf0 [snd_hda_core]) codec=0xffff8881db798000
+ Thread-1 (_hamm-13393   [007] .....   162.379764: a4_dn_pm: (snd_hdac_power_down_pm+0x0/0xf0 [snd_hda_core]) codec=0xffff8881db798000
+ Thread-3 (_hamm-13395   [011] .....   162.379850: a4_dn_pm: (snd_hdac_power_down_pm+0x0/0xf0 [snd_hda_core]) codec=0xffff8881db798000
+              sh-13454   [010] .....   162.379927: a4_dn_pm: (snd_hdac_power_down_pm+0x0/0xf0 [snd_hda_core]) codec=0xffff8881db798000
+              sh-13454   [010] .....   162.379930: a4_up_pm: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core]) codec=0xffff8881db798000

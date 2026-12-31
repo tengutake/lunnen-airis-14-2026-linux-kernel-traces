@@ -1,0 +1,23 @@
+[ 2497.538355] lunnen_wmi 43B5A593-AD62-4257-8546-91B0797BEC1B: WMAC ReadECReg group 0x04 offset 0x09 -> 0x00
+[ 2499.270814] lunnen_wmi 43B5A593-AD62-4257-8546-91B0797BEC1B: WMAC ReadECReg group 0x04 offset 0x09 -> 0x00
+[ 2500.580631] lunnen_wmi 43B5A593-AD62-4257-8546-91B0797BEC1B: WMAC ReadECReg group 0x04 offset 0x09 -> 0x00
+[ 2501.013240] lunnen_wmi 43B5A593-AD62-4257-8546-91B0797BEC1B: WMAC ReadECReg group 0x04 offset 0x09 -> 0x00
+[ 2502.876767] lunnen_wmi 43B5A593-AD62-4257-8546-91B0797BEC1B: WMAC ReadECReg group 0x04 offset 0x09 -> 0x00
+[ 2503.946028] lunnen_wmi 43B5A593-AD62-4257-8546-91B0797BEC1B: WMAC ReadECReg group 0x04 offset 0x09 -> 0x00
+[ 2506.000172] lunnen_wmi 43B5A593-AD62-4257-8546-91B0797BEC1B: WMAC ReadECReg group 0x04 offset 0x09 -> 0x00
+[ 2506.571104] snd_hda_intel 0000:03:00.1: bound 0000:03:00.0 (ops amdgpu_dm_audio_component_bind_ops [amdgpu])
+[ 2506.574319] input: HD-Audio Generic HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:08.1/0000:03:00.1/sound/card0/input17
+[ 2506.576656] input: HD-Audio Generic HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:08.1/0000:03:00.1/sound/card0/input18
+[ 2506.596675] input: HD-Audio Generic HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:08.1/0000:03:00.1/sound/card0/input19
+[ 2507.737584] lunnen_wmi 43B5A593-AD62-4257-8546-91B0797BEC1B: WMAC ReadECReg group 0x04 offset 0x09 -> 0x00
+[ 2507.846216] snd_hda_intel 0000:03:00.1: bound 0000:03:00.0 (ops amdgpu_dm_audio_component_bind_ops [amdgpu])
+[ 2507.850728] input: HD-Audio Generic HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:08.1/0000:03:00.1/sound/card0/input20
+[ 2507.851430] input: HD-Audio Generic HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:08.1/0000:03:00.1/sound/card0/input21
+[ 2507.851987] input: HD-Audio Generic HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:08.1/0000:03:00.1/sound/card0/input22
+[ 2508.973736] lunnen_wmi 43B5A593-AD62-4257-8546-91B0797BEC1B: WMAC ReadECReg group 0x04 offset 0x09 -> 0x00
+[ 2509.144079] snd_hda_intel 0000:03:00.1: bound 0000:03:00.0 (ops amdgpu_dm_audio_component_bind_ops [amdgpu])
+[ 2509.148444] input: HD-Audio Generic HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:08.1/0000:03:00.1/sound/card0/input23
+[ 2509.149320] input: HD-Audio Generic HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:08.1/0000:03:00.1/sound/card0/input24
+[ 2509.149784] input: HD-Audio Generic HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:08.1/0000:03:00.1/sound/card0/input25
+[ 2511.716388] snd_hda_intel 0000:03:00.1: IRQ timing workaround is activated for card #0. Suggest a bigger bdl_pos_adj.
+[ 2513.991688] lunnen_wmi 43B5A593-AD62-4257-8546-91B0797BEC1B: WMAC ReadECReg group 0x04 offset 0x09 -> 0x00

@@ -1,0 +1,67 @@
+{
+  "autosuspend_delay_status": {
+    "err": "",
+    "ok": true,
+    "rc": 0,
+    "status": "written"
+  },
+  "collection_status": "COMPLETED",
+  "debug_locks_after": 1,
+  "debug_locks_before": 1,
+  "dry_run": false,
+  "ok": true,
+  "preflight": {
+    "codec_bound": true,
+    "conexant_intree": "Y",
+    "debug_locks_before": 1,
+    "kasan_enabled": true,
+    "oot_modules": [],
+    "tainted_before": 0,
+    "tas5805m_loaded": false,
+    "uname_r": "7.4.0-vanilla-dbg",
+    "uname_v": "#dbg1.lunnen.16 SMP PREEMPT_DYNAMIC Mon Dec 28 11:58:16 UTC 2026"
+  },
+  "run_dir": "/home/anonymous/tmp/scratch/lunnen/run/a4-rpm-stress-20261229T082928133575Z",
+  "run_id": "a4-rpm-stress-20261229T082928133575Z",
+  "scenario": "a4-rpm-stress",
+  "stress": {
+    "bursts": 273,
+    "d_state_count": 0,
+    "d_state_stacks": [
+      {
+        "comm": "kworker/u64:9+events_unbound",
+        "pid": "18945",
+        "stack": "[<0>] drm_atomic_helper_wait_for_flip_done+0xe8/0x220\n[<0>] amdgpu_dm_atomic_commit_tail+0x49d8/0xad80 [amdgpu]\n[<0>] commit_tail.isra.0+0x210/0x4c0\n[<0>] commit_work+0x12/0x20\n[<0>] process_one_work+0x9c0/0x1860\n[<0>] worker_thread+0x604/0x1020\n[<0>] kthread+0x371/0x470\n[<0>] ret_from_fork+0x79c/0x9d0\n[<0>] ret_from_fork_asm+0x1a/0x30",
+        "stat": "D",
+        "tid": "18945"
+      },
+      {
+        "comm": "kworker/u64:13+mt76",
+        "pid": "18948",
+        "stack": "[<0>] worker_thread+0x573/0x1020\n[<0>] kthread+0x371/0x470\n[<0>] ret_from_fork+0x79c/0x9d0\n[<0>] ret_from_fork_asm+0x1a/0x30",
+        "stat": "D",
+        "tid": "18948"
+      }
+    ],
+    "debug_locks_after": 1,
+    "dmesg_faults_count": 0,
+    "kasan_hits": 0,
+    "suspend_cycles": 273,
+    "tainted_after": 0,
+    "wedged_resuming": false,
+    "worker_errors": 0,
+    "worker_ops": 1088,
+    "worker_pid": "17580"
+  },
+  "tainted_after": 0,
+  "tainted_before": 0,
+  "trace_path": "/home/anonymous/tmp/scratch/lunnen/run/a4-rpm-stress-20261229T082928133575Z/trace.jsonl",
+  "uname_r": "7.4.0-vanilla-dbg",
+  "uname_v": "#dbg1.lunnen.16 SMP PREEMPT_DYNAMIC Mon Dec 28 11:58:16 UTC 2026",
+  "verdict": {
+    "ok": true,
+    "path": "/home/anonymous/tmp/scratch/lunnen/run/a4-rpm-stress-20261229T082928133575Z/verdict.json",
+    "violations": []
+  },
+  "violations": []
+}

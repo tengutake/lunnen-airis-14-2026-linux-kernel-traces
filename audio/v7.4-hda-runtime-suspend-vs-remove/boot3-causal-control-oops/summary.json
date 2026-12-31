@@ -1,0 +1,130 @@
+{
+  "control_cycles": [
+    {
+      "bind_err": "",
+      "bind_rc": 0,
+      "cycle": 1,
+      "debug_locks_after": 1,
+      "fault_error": null,
+      "kasan_hits": 0,
+      "tainted_after": 0,
+      "unbind_err": "",
+      "unbind_rc": 0,
+      "wedged": false
+    },
+    {
+      "bind_err": "",
+      "bind_rc": 0,
+      "cycle": 2,
+      "debug_locks_after": 1,
+      "fault_error": null,
+      "kasan_hits": 0,
+      "tainted_after": 0,
+      "unbind_err": "",
+      "unbind_rc": 0,
+      "wedged": false
+    },
+    {
+      "bind_err": "",
+      "bind_rc": 0,
+      "cycle": 3,
+      "debug_locks_after": 1,
+      "fault_error": null,
+      "kasan_hits": 0,
+      "tainted_after": 0,
+      "unbind_err": "",
+      "unbind_rc": 0,
+      "wedged": false
+    },
+    {
+      "bind_err": "",
+      "bind_rc": 0,
+      "cycle": 4,
+      "debug_locks_after": 1,
+      "fault_error": null,
+      "kasan_hits": 0,
+      "tainted_after": 0,
+      "unbind_err": "",
+      "unbind_rc": 0,
+      "wedged": false
+    },
+    {
+      "bind_err": "",
+      "bind_rc": 0,
+      "cycle": 5,
+      "debug_locks_after": 1,
+      "fault_error": null,
+      "kasan_hits": 0,
+      "tainted_after": 0,
+      "unbind_err": "",
+      "unbind_rc": 0,
+      "wedged": false
+    }
+  ],
+  "dry_run": false,
+  "pipewire_holders": [],
+  "preflight": {
+    "conexant_intree": "Y",
+    "debug_locks_before": 1,
+    "kasan_enabled": true,
+    "oot_modules": [],
+    "tainted_before": 0,
+    "tas5805m_loaded": false,
+    "uname_r": "7.4.0-vanilla-dbg",
+    "uname_v": "#dbg1.lunnen.16 SMP PREEMPT_DYNAMIC Mon Dec 28 11:58:16 UTC 2026"
+  },
+  "profile": "loaded",
+  "repro": {
+    "autosuspend_delay_status": {
+      "err": "[Errno 5] Input/output error",
+      "ok": false,
+      "rc": -1,
+      "status": "skipped_unreadable"
+    },
+    "bind_rc": -1,
+    "delay_ms": 0,
+    "error": "timeout after 15.0s",
+    "has_freer_stack": false,
+    "has_reader_stack": true,
+    "kasan_in_conexant": true,
+    "reproduced": true,
+    "round": 1,
+    "stop": true,
+    "unbind_rc": 124,
+    "wedged": true
+  },
+  "repro_attempts": [
+    {
+      "autosuspend_delay_status": {
+        "err": "[Errno 5] Input/output error",
+        "ok": false,
+        "rc": -1,
+        "status": "skipped_unreadable"
+      },
+      "bind_rc": -1,
+      "delay_ms": 0,
+      "error": "timeout after 15.0s",
+      "reproduced": true,
+      "round": 1,
+      "unbind_rc": 124,
+      "wedged": true
+    }
+  ],
+  "run_dir": "/home/anonymous/tmp/scratch/lunnen/run/a5-codec-rpm-uaf-20261229T083326Z",
+  "run_id": "a5-codec-rpm-uaf-20261229T083326Z",
+  "scenario": "a5-codec-rpm-uaf",
+  "trace_path": "/home/anonymous/tmp/scratch/lunnen/run/a5-codec-rpm-uaf-20261229T083326Z/trace.jsonl",
+  "user": "anonymous",
+  "verdict": {
+    "ok": false,
+    "path": "/home/anonymous/tmp/scratch/lunnen/run/a5-codec-rpm-uaf-20261229T083326Z/verdict.json",
+    "violations": [
+      "a5_repro_freer_stack: row 1/1 got False, expected True",
+      "a5_repro_not_wedged: row 1/1 got True, expected False"
+    ]
+  },
+  "violations": [
+    "restore control failed rc=124: timeout after 15.0s",
+    "rebind hdaudioC1D0 failed rc=124: timeout after 15.0s"
+  ]
+}

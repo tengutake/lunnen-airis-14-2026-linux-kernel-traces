@@ -1,0 +1,1612 @@
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 1600/1600   #P:16
+#
+#                                _-----=> irqs-off/BH-disabled
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| / _-=> migrate-disable
+#                              |||| /     delay
+#           TASK-PID     CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |         |   |||||     |         |
+           lspci-23917   [002] d..1.   566.626647: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-2
+           lspci-23917   [002] d..1.   566.626654: rpm_resume: 0000:03:00.6 flags-0 cnt-1  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [002] d..1.   566.626655: rpm_resume: 0000:00:08.1 flags-0 cnt-2  dep-0  auto-1 p-0 irq-0 child-2
+   kworker/u64:8-1037    [012] d..1.   566.647381: rpm_suspend: 0000:03:00.6 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:8-1037    [012] .....   566.647394: azx_runtime_suspend: (azx_runtime_suspend+0x0/0x3a0 [snd_hda_intel])
+           lspci-23917   [002] d..1.   566.655208: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-3
+           lspci-23917   [002] d..1.   566.663511: rpm_resume: 0000:03:00.6 flags-0 cnt-1  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [002] d..1.   566.663517: rpm_resume: 0000:00:08.1 flags-0 cnt-2  dep-0  auto-1 p-0 irq-0 child-2
+           lspci-23917   [002] d..1.   566.683619: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-3
+   kworker/u64:8-1037    [012] d..1.   566.683671: rpm_suspend: 0000:03:00.6 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:8-1037    [012] .....   566.683682: azx_runtime_suspend: (azx_runtime_suspend+0x0/0x3a0 [snd_hda_intel])
+           lspci-23917   [002] d..1.   566.683699: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-3
+           lspci-23917   [002] d..1.   566.700713: rpm_resume: 0000:03:00.6 flags-0 cnt-1  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [002] d..1.   566.700720: rpm_resume: 0000:00:08.1 flags-0 cnt-2  dep-0  auto-1 p-0 irq-0 child-2
+   kworker/u64:8-1037    [012] d..1.   566.720182: rpm_suspend: 0000:03:00.6 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:8-1037    [012] .....   566.720196: azx_runtime_suspend: (azx_runtime_suspend+0x0/0x3a0 [snd_hda_intel])
+           lspci-23917   [002] d..1.   566.720218: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-3
+           lspci-23917   [002] d..1.   566.735722: rpm_resume: 0000:03:00.6 flags-0 cnt-1  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [002] d..1.   566.735729: rpm_resume: 0000:00:08.1 flags-0 cnt-2  dep-0  auto-1 p-0 irq-0 child-2
+         wayfire-10105   [002] d..1.   566.743671: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   566.743771: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   566.743789: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   566.743792: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744228: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744278: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744282: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744285: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744304: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744338: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744350: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744352: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744355: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744370: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744380: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744578: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.744590: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.745456: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.745459: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.745461: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.745469: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.745473: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.745601: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [010] d..1.   566.753056: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   566.753142: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   566.753149: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.753476: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [010] d..1.   566.753721: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.753935: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   566.753986: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   566.754006: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   566.754009: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754565: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754583: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754587: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754589: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754594: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754609: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754613: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754616: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754618: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754627: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754632: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754689: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754698: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754701: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754704: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754705: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754713: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754716: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   566.754774: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+   kworker/u64:3-153     [011] d..1.   566.755300: rpm_suspend: 0000:03:00.6 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:3-153     [011] .....   566.755321: azx_runtime_suspend: (azx_runtime_suspend+0x0/0x3a0 [snd_hda_intel])
+           lspci-23917   [006] d..1.   566.755379: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-3
+         wayfire-10105   [002] d..1.   566.770366: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+           lspci-23917   [006] d..1.   566.772097: rpm_resume: 0000:03:00.6 flags-0 cnt-1  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [006] d..1.   566.772099: rpm_resume: 0000:00:08.1 flags-0 cnt-2  dep-0  auto-1 p-0 irq-0 child-2
+   kworker/u64:3-153     [004] d..1.   566.789919: rpm_suspend: 0000:03:00.6 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:3-153     [004] .....   566.789934: azx_runtime_suspend: (azx_runtime_suspend+0x0/0x3a0 [snd_hda_intel])
+           lspci-23917   [006] d..1.   566.789947: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-3
+           lspci-23917   [006] d..1.   566.806194: rpm_resume: 0000:03:00.6 flags-0 cnt-1  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [006] d..1.   566.806200: rpm_resume: 0000:00:08.1 flags-0 cnt-2  dep-0  auto-1 p-0 irq-0 child-2
+   kworker/u64:3-153     [004] d..1.   566.824564: rpm_suspend: 0000:03:00.6 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:3-153     [004] .....   566.824574: azx_runtime_suspend: (azx_runtime_suspend+0x0/0x3a0 [snd_hda_intel])
+           lspci-23917   [006] d..1.   566.824584: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-3
+           lspci-23917   [009] d..1.   566.842155: rpm_resume: 0000:03:00.6 flags-0 cnt-1  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [009] d..1.   566.842161: rpm_resume: 0000:00:08.1 flags-0 cnt-2  dep-0  auto-1 p-0 irq-0 child-2
+           lspci-23917   [006] d..1.   566.864759: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-3
+   kworker/u64:3-153     [007] d..1.   566.864792: rpm_suspend: 0000:03:00.6 flags-a cnt-2  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:3-153     [007] d..1.   566.864865: rpm_suspend: 0000:03:00.6 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [006] d..1.   566.864872: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-3
+   kworker/u64:3-153     [007] .....   566.864874: azx_runtime_suspend: (azx_runtime_suspend+0x0/0x3a0 [snd_hda_intel])
+           lspci-23917   [006] d..1.   566.882151: rpm_resume: 0000:03:00.6 flags-0 cnt-1  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [006] d..1.   566.882159: rpm_resume: 0000:00:08.1 flags-0 cnt-2  dep-0  auto-1 p-0 irq-0 child-2
+   kworker/u64:3-153     [007] d..1.   566.901771: rpm_suspend: 0000:03:00.6 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [006] d..1.   566.901773: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-3
+   kworker/u64:3-153     [007] .....   566.901784: azx_runtime_suspend: (azx_runtime_suspend+0x0/0x3a0 [snd_hda_intel])
+           lspci-23917   [006] d..1.   566.918582: rpm_resume: 0000:03:00.6 flags-0 cnt-1  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [006] d..1.   566.918589: rpm_resume: 0000:00:08.1 flags-0 cnt-2  dep-0  auto-1 p-0 irq-0 child-2
+          <idle>-0       [007] d.h2.   566.935723: rpm_suspend: 3-5 flags-9 cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:3-153     [002] d..1.   566.938403: rpm_suspend: 0000:03:00.6 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [006] d..1.   566.938403: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-3
+   kworker/u64:3-153     [002] .....   566.938417: azx_runtime_suspend: (azx_runtime_suspend+0x0/0x3a0 [snd_hda_intel])
+           lspci-23917   [006] d..1.   566.955180: rpm_resume: 0000:03:00.6 flags-0 cnt-1  dep-0  auto-1 p-0 irq-0 child-0
+           lspci-23917   [006] d..1.   566.955187: rpm_resume: 0000:00:08.1 flags-0 cnt-2  dep-0  auto-1 p-0 irq-0 child-2
+           lspci-23917   [006] d..1.   566.974818: rpm_resume: 0000:00:08.1 flags-4 cnt-1  dep-0  auto-1 p-0 irq-0 child-3
+   kworker/u64:3-153     [002] d..1.   566.974825: rpm_suspend: 0000:03:00.6 flags-a cnt-2  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:3-153     [002] d..1.   566.974872: rpm_suspend: 0000:03:00.6 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:3-153     [002] .....   566.974880: azx_runtime_suspend: (azx_runtime_suspend+0x0/0x3a0 [snd_hda_intel])
+           lspci-23921   [009] d..1.   567.013891: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022466: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022496: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022506: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022518: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022565: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022584: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022596: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022605: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022612: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022621: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022633: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022661: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022691: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022721: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022727: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022737: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022747: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022775: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022807: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+           lspci-23921   [002] d..1.   567.022813: rpm_resume: pci0000:00 flags-4 cnt-1  dep-1  auto-1 p-0 irq-0 child-21
+              sh-23926   [002] d..1.   567.101074: rpm_resume: hdaudioC1D0 flags-0 cnt-1  dep-0  auto-0 p-0 irq-0 child-0
+              sh-23926   [002] d..1.   567.101079: rpm_resume: 0000:03:00.6 flags-0 cnt-1  dep-0  auto-1 p-0 irq-0 child-0
+              sh-23926   [002] d..1.   567.101081: rpm_resume: 0000:00:08.1 flags-0 cnt-1  dep-0  auto-1 p-0 irq-0 child-2
+              sh-23926   [002] .....   567.119572: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.119577: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.119581: hda_send_cmd: [0000:03:00.6:0] val=0x00170500
+              sh-23926   [002] .....   567.119594: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.119696: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.119699: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.119699: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.119700: hda_send_cmd: [0000:03:00.6:0] val=0x01070500
+              sh-23926   [002] .....   567.119708: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.119786: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.119787: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.119787: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.119788: hda_send_cmd: [0000:03:00.6:0] val=0x01170500
+              sh-23926   [002] .....   567.119796: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.119869: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.119870: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.119870: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.119871: hda_send_cmd: [0000:03:00.6:0] val=0x01370500
+              sh-23926   [002] .....   567.119879: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.119952: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.119953: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.119954: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.119954: hda_send_cmd: [0000:03:00.6:0] val=0x01470500
+              sh-23926   [002] .....   567.119962: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.120036: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.120037: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.120037: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.120038: hda_send_cmd: [0000:03:00.6:0] val=0x01570500
+              sh-23926   [002] .....   567.120046: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.120119: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.120120: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.120121: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.120121: hda_send_cmd: [0000:03:00.6:0] val=0x01670500
+              sh-23926   [002] .....   567.120137: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.120191: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.120192: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.120192: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.120193: hda_send_cmd: [0000:03:00.6:0] val=0x01770500
+              sh-23926   [002] .....   567.120200: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.120286: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.120286: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.120286: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.120287: hda_send_cmd: [0000:03:00.6:0] val=0x01870500
+              sh-23926   [002] .....   567.120295: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.120360: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.120360: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.120360: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.120361: hda_send_cmd: [0000:03:00.6:0] val=0x01970500
+              sh-23926   [002] .....   567.120368: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.120452: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.120452: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.120452: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.120453: hda_send_cmd: [0000:03:00.6:0] val=0x01a70500
+              sh-23926   [002] .....   567.120460: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.120535: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.120535: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.120536: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.120536: hda_send_cmd: [0000:03:00.6:0] val=0x01d70500
+              sh-23926   [002] .....   567.120544: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.120618: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.120619: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.120619: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.120620: hda_send_cmd: [0000:03:00.6:0] val=0x01e70500
+              sh-23926   [002] .....   567.120628: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.120701: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.120702: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.120703: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.120703: hda_send_cmd: [0000:03:00.6:0] val=0x01f70500
+              sh-23926   [002] .....   567.120711: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.120785: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.120785: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.120786: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.120786: hda_send_cmd: [0000:03:00.6:0] val=0x02070500
+              sh-23926   [002] .....   567.120794: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.120868: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.120869: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.120869: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.120870: hda_send_cmd: [0000:03:00.6:0] val=0x02170500
+              sh-23926   [002] .....   567.120878: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.120940: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.120941: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.120942: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.120942: hda_send_cmd: [0000:03:00.6:0] val=0x02270500
+              sh-23926   [002] .....   567.120952: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.121031: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.121032: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.121033: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.121033: hda_send_cmd: [0000:03:00.6:0] val=0x02370500
+              sh-23926   [002] .....   567.121041: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.121107: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.121107: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.121108: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.121108: hda_send_cmd: [0000:03:00.6:0] val=0x02470500
+              sh-23926   [002] .....   567.121124: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.121190: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.121191: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.121191: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.121191: hda_send_cmd: [0000:03:00.6:0] val=0x02570500
+              sh-23926   [002] .....   567.121202: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.121273: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.121273: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.121273: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.121274: hda_send_cmd: [0000:03:00.6:0] val=0x02670500
+              sh-23926   [002] .....   567.121282: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.121356: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.121356: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.121356: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.121357: hda_send_cmd: [0000:03:00.6:0] val=0x02770500
+              sh-23926   [002] .....   567.121364: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.121438: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.121439: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.121439: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.121440: hda_send_cmd: [0000:03:00.6:0] val=0x001f0500
+              sh-23926   [002] .....   567.121447: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.121523: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.121539: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.121541: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.121541: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.121541: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.121542: hda_send_cmd: [0000:03:00.6:0] val=0x016707c0
+              sh-23926   [002] .....   567.121550: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.121626: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.121628: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.121628: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.121628: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.121629: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.121629: hda_send_cmd: [0000:03:00.6:0] val=0x01670100
+              sh-23926   [002] .....   567.121636: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.121709: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.121720: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.121720: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.121721: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.121721: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.121721: hda_send_cmd: [0000:03:00.6:0] val=0x01770740
+              sh-23926   [002] .....   567.121729: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.121794: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.121795: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.121795: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.121795: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.121796: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.121796: hda_send_cmd: [0000:03:00.6:0] val=0x01770101
+              sh-23926   [002] .....   567.121805: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.121877: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.121882: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.121883: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.121883: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.121883: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.121883: hda_send_cmd: [0000:03:00.6:0] val=0x01970724
+              sh-23926   [002] .....   567.121889: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.121960: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.121962: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.121962: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.121962: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.121962: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.121963: hda_send_cmd: [0000:03:00.6:0] val=0x01a70720
+              sh-23926   [002] .....   567.121969: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.122042: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.122062: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.122062: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.122062: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.122063: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.122063: hda_send_cmd: [0000:03:00.6:0] val=0x01370102
+              sh-23926   [002] .....   567.122070: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.122148: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.122170: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.122170: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.122171: hda_send_cmd: [0000:03:00.6:0] val=0x016f0900
+              sh-23926   [002] .....   567.122178: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.122251: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.122254: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.122254: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.122254: hda_send_cmd: [0000:03:00.6:0] val=0x019f0900
+              sh-23926   [002] .....   567.122260: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.122334: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.122338: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.122338: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.122338: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.122339: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.122339: hda_send_cmd: [0000:03:00.6:0] val=0x01039080
+              sh-23926   [002] .....   567.122345: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.122418: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.122419: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.122419: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.122419: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.122420: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.122420: hda_send_cmd: [0000:03:00.6:0] val=0x0103a080
+              sh-23926   [002] .....   567.122427: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.122501: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.122502: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.122502: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.122503: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.122503: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.122503: hda_send_cmd: [0000:03:00.6:0] val=0x0113904a
+              sh-23926   [002] .....   567.122510: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.122583: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.122584: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.122584: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.122585: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.122585: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.122585: hda_send_cmd: [0000:03:00.6:0] val=0x0113a04a
+              sh-23926   [002] .....   567.122592: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.122667: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.122668: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.122668: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.122668: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.122669: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.122669: hda_send_cmd: [0000:03:00.6:0] val=0x0123a003
+              sh-23926   [002] .....   567.122676: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.122750: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.122751: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.122752: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.122752: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.122752: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.122753: hda_send_cmd: [0000:03:00.6:0] val=0x01335080
+              sh-23926   [002] .....   567.122759: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.122833: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.122834: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.122834: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.122834: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.122834: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.122835: hda_send_cmd: [0000:03:00.6:0] val=0x01335147
+              sh-23926   [002] .....   567.122842: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.122917: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.122917: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.122917: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.122918: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.122918: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.122918: hda_send_cmd: [0000:03:00.6:0] val=0x01335247
+              sh-23926   [002] .....   567.122926: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123000: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123000: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123000: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123001: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123001: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123001: hda_send_cmd: [0000:03:00.6:0] val=0x01335380
+              sh-23926   [002] .....   567.123009: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123083: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123084: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123084: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123084: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123084: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123085: hda_send_cmd: [0000:03:00.6:0] val=0x01335480
+              sh-23926   [002] .....   567.123092: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123157: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123158: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123158: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123159: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123159: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123159: hda_send_cmd: [0000:03:00.6:0] val=0x01336080
+              sh-23926   [002] .....   567.123165: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123231: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123231: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123231: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123232: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123232: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123232: hda_send_cmd: [0000:03:00.6:0] val=0x01336147
+              sh-23926   [002] .....   567.123241: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123314: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123314: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123315: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123315: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123315: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123316: hda_send_cmd: [0000:03:00.6:0] val=0x01336247
+              sh-23926   [002] .....   567.123323: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123396: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123397: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123397: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123398: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123398: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123398: hda_send_cmd: [0000:03:00.6:0] val=0x01336380
+              sh-23926   [002] .....   567.123405: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123479: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123479: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123480: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123480: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123480: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123480: hda_send_cmd: [0000:03:00.6:0] val=0x01336480
+              sh-23926   [002] .....   567.123488: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123562: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123564: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123564: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123564: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123565: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123565: hda_send_cmd: [0000:03:00.6:0] val=0x01370102
+              sh-23926   [002] .....   567.123572: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123646: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123648: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123648: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123649: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123649: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123649: hda_send_cmd: [0000:03:00.6:0] val=0x01670100
+              sh-23926   [002] .....   567.123655: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123729: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123730: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123730: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123730: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123731: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123731: hda_send_cmd: [0000:03:00.6:0] val=0x016707c0
+              sh-23926   [002] .....   567.123738: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123813: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123814: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123814: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123814: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123814: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123815: hda_send_cmd: [0000:03:00.6:0] val=0x01670881
+              sh-23926   [002] .....   567.123822: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123896: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123897: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123897: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123898: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123898: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123898: hda_send_cmd: [0000:03:00.6:0] val=0x01770101
+              sh-23926   [002] .....   567.123905: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.123979: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.123980: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.123980: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.123980: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.123981: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.123981: hda_send_cmd: [0000:03:00.6:0] val=0x01770740
+              sh-23926   [002] .....   567.123988: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.124063: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.124063: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.124064: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.124064: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.124064: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.124064: hda_send_cmd: [0000:03:00.6:0] val=0x01935000
+              sh-23926   [002] .....   567.124072: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.124147: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.124147: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.124148: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.124148: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.124148: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.124148: hda_send_cmd: [0000:03:00.6:0] val=0x01936000
+              sh-23926   [002] .....   567.124156: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.124230: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.124231: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.124231: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.124232: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.124232: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.124232: hda_send_cmd: [0000:03:00.6:0] val=0x01970724
+              sh-23926   [002] .....   567.124239: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.124313: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.124314: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.124314: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.124314: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.124314: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.124315: hda_send_cmd: [0000:03:00.6:0] val=0x01970882
+              sh-23926   [002] .....   567.124322: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.124397: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.124398: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.124398: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.124399: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.124399: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.124399: hda_send_cmd: [0000:03:00.6:0] val=0x01a35000
+              sh-23926   [002] .....   567.124408: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.124481: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.124481: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.124481: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.124482: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.124482: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.124482: hda_send_cmd: [0000:03:00.6:0] val=0x01a36000
+              sh-23926   [002] .....   567.124490: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.124563: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.124564: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+              sh-23926   [002] .....   567.124564: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+              sh-23926   [002] .....   567.124564: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.124565: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.124565: hda_send_cmd: [0000:03:00.6:0] val=0x01a70720
+              sh-23926   [002] .....   567.124572: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.124646: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.124651: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.124651: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.124652: hda_send_cmd: [0000:03:00.6:0] val=0x01670c02
+              sh-23926   [002] .....   567.124657: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.124730: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.124731: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.124731: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.124732: hda_send_cmd: [0000:03:00.6:0] val=0x01770c02
+              sh-23926   [002] .....   567.124739: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.124813: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.124814: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.124814: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.124814: hda_send_cmd: [0000:03:00.6:0] val=0x01d70c02
+              sh-23926   [002] .....   567.124822: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.124896: hda_get_response: [0000:03:00.6:0] val=0x00000000
+              sh-23926   [002] .....   567.124897: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+              sh-23926   [002] .....   567.124897: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+              sh-23926   [002] .....   567.124897: hda_send_cmd: [0000:03:00.6:0] val=0x02670c02
+              sh-23926   [002] .....   567.124905: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+              sh-23926   [002] .....   567.124979: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [002] d..1.   567.163079: rpm_suspend: hdaudioC1D0 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:3-153     [002] .....   567.163091: hda_call_codec_suspend: (hda_call_codec_suspend+0x0/0x3e0 [snd_hda_codec])
+   kworker/u64:3-153     [002] .....   567.163109: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [002] .....   567.163113: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [002] .....   567.163139: hda_send_cmd: [0000:03:00.6:0] val=0x01670c00
+   kworker/u64:3-153     [002] .....   567.163172: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [002] .....   567.163269: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [002] .....   567.163275: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [002] .....   567.163276: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [002] .....   567.163277: hda_send_cmd: [0000:03:00.6:0] val=0x01770c00
+   kworker/u64:3-153     [002] .....   567.163285: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [002] .....   567.163386: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [002] .....   567.163392: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [002] .....   567.163393: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [002] .....   567.163394: hda_send_cmd: [0000:03:00.6:0] val=0x01d70c00
+   kworker/u64:3-153     [002] .....   567.163402: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [002] .....   567.163481: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [002] .....   567.163486: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [002] .....   567.163489: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [002] .....   567.163490: hda_send_cmd: [0000:03:00.6:0] val=0x02670c00
+   kworker/u64:3-153     [002] .....   567.163499: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.163603: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.175176: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.175178: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.175181: hda_send_cmd: [0000:03:00.6:0] val=0x00170503
+   kworker/u64:3-153     [005] .....   567.175195: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.175292: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.175295: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.175295: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.175297: hda_send_cmd: [0000:03:00.6:0] val=0x01070503
+   kworker/u64:3-153     [005] .....   567.175308: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.175395: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.175396: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.175396: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.175397: hda_send_cmd: [0000:03:00.6:0] val=0x01170503
+   kworker/u64:3-153     [005] .....   567.175405: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.175502: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.175504: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.175505: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.175506: hda_send_cmd: [0000:03:00.6:0] val=0x01370503
+   kworker/u64:3-153     [005] .....   567.175516: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.175590: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.175591: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.175591: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.175592: hda_send_cmd: [0000:03:00.6:0] val=0x01470503
+   kworker/u64:3-153     [005] .....   567.175600: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.175672: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.175673: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.175674: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.175674: hda_send_cmd: [0000:03:00.6:0] val=0x01570503
+   kworker/u64:3-153     [005] .....   567.175682: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.175755: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.175756: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.175757: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.175758: hda_send_cmd: [0000:03:00.6:0] val=0x01670503
+   kworker/u64:3-153     [005] .....   567.175766: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.175786: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+         python3-23922   [007] .....   567.175790: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+         python3-23922   [007] .....   567.175792: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+         python3-23922   [007] .....   567.175793: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.175839: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.175840: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.175840: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.175841: hda_send_cmd: [0000:03:00.6:0] val=0x01770503
+   kworker/u64:3-153     [005] .....   567.175849: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.175923: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.175923: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.175924: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.175925: hda_send_cmd: [0000:03:00.6:0] val=0x01870503
+   kworker/u64:3-153     [005] .....   567.175933: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.176023: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.176024: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.176024: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.176025: hda_send_cmd: [0000:03:00.6:0] val=0x01970503
+   kworker/u64:3-153     [005] .....   567.176034: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.176130: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.176131: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.176131: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.176132: hda_send_cmd: [0000:03:00.6:0] val=0x01a70503
+   kworker/u64:3-153     [005] .....   567.176144: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.176215: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.177827: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.177828: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.177829: hda_send_cmd: [0000:03:00.6:0] val=0x01d70503
+   kworker/u64:3-153     [005] .....   567.177860: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.177944: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.177947: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.177948: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+         python3-23922   [007] .....   567.178002: hda_send_cmd: [0000:03:00.6:0] val=0x01a36001
+         python3-23922   [007] .....   567.178030: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.178138: hda_get_response: [0000:03:00.6:0] val=0x00000000
+         python3-23922   [007] .....   567.178612: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+         python3-23922   [007] .....   567.178613: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+         python3-23922   [007] .....   567.178614: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+         python3-23922   [007] .....   567.178615: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+         python3-23922   [007] .....   567.178616: hda_send_cmd: [0000:03:00.6:0] val=0x01a35001
+         python3-23922   [007] .....   567.178647: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.178725: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.178733: hda_send_cmd: [0000:03:00.6:0] val=0x01e70503
+   kworker/u64:3-153     [005] .....   567.178745: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.178782: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+         python3-23922   [007] .....   567.178782: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+         python3-23922   [007] .....   567.178783: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+         python3-23922   [007] .....   567.178784: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.178820: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.178824: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.178824: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.178826: hda_send_cmd: [0000:03:00.6:0] val=0x01f70503
+   kworker/u64:3-153     [005] .....   567.178838: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.178912: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.178916: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.178916: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+         python3-23922   [007] .....   567.178932: hda_send_cmd: [0000:03:00.6:0] val=0x01a36000
+         python3-23922   [007] .....   567.178939: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.179009: hda_get_response: [0000:03:00.6:0] val=0x00000000
+         python3-23922   [007] .....   567.179015: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+         python3-23922   [007] .....   567.179016: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+         python3-23922   [007] .....   567.179017: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+         python3-23922   [007] .....   567.179017: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+         python3-23922   [007] .....   567.179018: hda_send_cmd: [0000:03:00.6:0] val=0x01a35000
+         python3-23922   [007] .....   567.179026: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.179086: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.179096: hda_send_cmd: [0000:03:00.6:0] val=0x02070503
+   kworker/u64:3-153     [005] .....   567.179105: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.179108: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+         python3-23922   [007] .....   567.179109: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+         python3-23922   [007] .....   567.179109: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+         python3-23922   [007] .....   567.179109: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.179177: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.179179: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.179180: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.179181: hda_send_cmd: [0000:03:00.6:0] val=0x02170503
+   kworker/u64:3-153     [005] .....   567.179189: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.179262: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.179264: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.179265: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+         python3-23922   [007] .....   567.179268: hda_send_cmd: [0000:03:00.6:0] val=0x01a36001
+         python3-23922   [007] .....   567.179276: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.179342: hda_get_response: [0000:03:00.6:0] val=0x00000000
+         python3-23922   [007] .....   567.179348: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+         python3-23922   [007] .....   567.179348: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+         python3-23922   [007] .....   567.179349: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+         python3-23922   [007] .....   567.179350: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.179350: hda_send_cmd: [0000:03:00.6:0] val=0x02270503
+   kworker/u64:3-153     [005] .....   567.179358: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.179428: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.179431: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.179432: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.179432: hda_send_cmd: [0000:03:00.6:0] val=0x02370503
+   kworker/u64:3-153     [005] .....   567.179440: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.179511: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.179514: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.179514: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+         python3-23922   [007] .....   567.179531: hda_send_cmd: [0000:03:00.6:0] val=0x01a35001
+         python3-23922   [007] .....   567.179542: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.179612: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.179619: hda_send_cmd: [0000:03:00.6:0] val=0x02470503
+   kworker/u64:3-153     [005] .....   567.179627: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.179635: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+         python3-23922   [007] .....   567.179635: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+         python3-23922   [007] .....   567.179636: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+         python3-23922   [007] .....   567.179637: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.179699: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.179702: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.179702: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.179703: hda_send_cmd: [0000:03:00.6:0] val=0x02570503
+   kworker/u64:3-153     [005] .....   567.179711: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.179783: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.179785: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.179786: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+         python3-23922   [007] .....   567.180280: hda_send_cmd: [0000:03:00.6:0] val=0x01a36000
+         python3-23922   [007] .....   567.180317: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.180390: hda_get_response: [0000:03:00.6:0] val=0x00000000
+         python3-23922   [007] .....   567.180398: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+         python3-23922   [007] .....   567.180398: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+         python3-23922   [007] .....   567.180400: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+         python3-23922   [007] .....   567.180400: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+         python3-23922   [007] .....   567.180401: hda_send_cmd: [0000:03:00.6:0] val=0x01a35000
+         python3-23922   [007] .....   567.180409: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.180481: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.180490: hda_send_cmd: [0000:03:00.6:0] val=0x02670503
+   kworker/u64:3-153     [005] .....   567.180498: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.180511: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+         python3-23922   [007] .....   567.180511: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+         python3-23922   [007] .....   567.180512: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+         python3-23922   [007] .....   567.180512: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.180572: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.180573: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.180574: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.180574: hda_send_cmd: [0000:03:00.6:0] val=0x02770503
+   kworker/u64:3-153     [005] .....   567.180582: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.180655: hda_get_response: [0000:03:00.6:0] val=0x00000000
+   kworker/u64:3-153     [005] .....   567.180657: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+   kworker/u64:3-153     [005] .....   567.180657: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+         python3-23922   [007] .....   567.180679: hda_send_cmd: [0000:03:00.6:0] val=0x01a36001
+         python3-23922   [007] .....   567.180688: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+         python3-23922   [007] .....   567.180757: hda_get_response: [0000:03:00.6:0] val=0x00000000
+         python3-23922   [007] .....   567.180763: snd_hdac_keep_power_up_entry: (snd_hdac_keep_power_up+0x0/0xb0 [snd_hda_core])
+         python3-23922   [007] .....   567.180764: snd_hdac_keep_power_up_ret: (hda_reg_write+0x10d/0x3b0 [snd_hda_core] <- snd_hdac_keep_power_up)
+         python3-23922   [007] .....   567.180765: snd_hdac_power_up_pm_entry: (snd_hdac_power_up_pm+0x0/0xa0 [snd_hda_core])
+         python3-23922   [007] .....   567.180765: snd_hdac_power_up_pm_ret: (codec_exec_verb+0x86/0x350 [snd_hda_codec] <- snd_hdac_power_up_pm)
+   kworker/u64:3-153     [005] .....   567.180766: hda_send_cmd: [0000:03:00.6:0] val=0x001f0500
+   kworker/u64:3-153     [005] .....   567.180774: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] .....   567.180825: hda_get_response: [0000:03:00.6:0] val=0x00000233
+         python3-23922   [007] .....   567.180847: hda_send_cmd: [0000:03:00.6:0] val=0x01a35001
+         python3-23922   [007] .....   567.180855: azx_get_response: (azx_get_response+0x0/0xb30 [snd_hda_codec])
+   kworker/u64:3-153     [005] d..1.   567.180859: rpm_suspend: 0000:03:00.6 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:3-153     [005] .....   567.180863: azx_runtime_suspend: (azx_runtime_suspend+0x0/0x3a0 [snd_hda_intel])
+           kitty-12628   [010] d..1.   567.252218: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   567.252382: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   567.252390: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [010] d..1.   567.253110: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   567.253775: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   567.253876: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   567.253906: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   567.253909: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [002] d..1.   567.254627: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.254752: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.254763: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.254770: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.254786: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.254845: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.254865: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.254872: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.254878: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.254898: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.254918: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.255217: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.255248: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.255257: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.255265: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.255270: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.255287: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.255290: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   567.255378: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.270339: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [006] d..1.   567.751904: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   567.752112: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   567.752123: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [006] d..1.   567.752994: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.753722: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   567.753789: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   567.753804: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   567.753805: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754081: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754168: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754176: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754182: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754198: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754250: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754268: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754275: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754280: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754298: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754316: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754622: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754649: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754656: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754663: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754667: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754684: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754693: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.754883: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   567.770473: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          <idle>-0       [007] dNh2.   567.851029: rpm_suspend: 3-5 flags-9 cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+   kworker/u64:3-153     [001] d..1.   567.851111: rpm_suspend: 3-5 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+           kitty-12628   [002] d..1.   568.251682: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   568.251772: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   568.251776: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [002] d..1.   568.252163: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   568.252757: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.252801: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.252815: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.252817: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   568.253196: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   568.253242: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   568.253247: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   568.253251: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [015] d..1.   568.253262: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253356: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253393: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253405: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253413: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253443: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253463: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253834: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253873: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253882: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253889: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253894: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253915: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.253924: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.254087: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.270352: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-10490   [002] d..1.   568.546339: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [001] d..1.   568.546424: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [001] d..1.   568.546454: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [001] d..1.   568.546459: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-23780   [014] d..1.   568.546542: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-10534   [010] d..1.   568.546546: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [001] d..1.   568.547003: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [001] d..1.   568.547014: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [001] d..1.   568.547016: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+ QSGRenderThread-10488   [007] d..1.   568.547025: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.547534: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.547537: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+ QSGRenderThread-10532   [005] d..1.   568.547565: rpm_resume: 0000:03:00.0 flags-4 cnt-8  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.547629: rpm_resume: 0000:03:00.0 flags-4 cnt-8  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.547702: rpm_resume: 0000:03:00.0 flags-4 cnt-8  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.547726: rpm_resume: 0000:03:00.0 flags-4 cnt-8  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.547728: rpm_resume: 0000:03:00.0 flags-4 cnt-9  dep-0  auto-0 p-0 irq-0 child-0
+ QSGRenderThread-23778   [009] d..1.   568.547890: rpm_resume: 0000:03:00.0 flags-4 cnt-8  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.548290: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.548360: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.548368: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.548374: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.548388: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.548468: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.548501: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.548508: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.548513: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.548538: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.548564: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.548969: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.549005: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.549016: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.549026: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.549033: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.549062: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.549074: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.549329: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-10490   [002] d..1.   568.550612: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.550639: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.550652: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.550653: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.553535: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.553858: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.553933: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.553958: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.553961: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554561: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554618: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554626: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554632: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554642: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554675: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554700: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554707: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554713: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554739: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554752: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554927: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554955: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554965: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554973: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.554978: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.555002: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.555015: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.555235: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-23780   [014] d..1.   568.555619: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.555657: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.555669: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.555671: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-10534   [010] d..1.   568.555900: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.556034: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.556043: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.556044: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+ QSGRenderThread-23778   [009] d..1.   568.556064: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.570326: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.570805: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.570873: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.570904: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.570910: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.571705: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.571796: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.571806: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.571814: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.571835: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.571937: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.571963: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.571971: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.571978: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.572007: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.572038: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.572417: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.572447: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.572457: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.572464: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.572469: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.572489: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.572499: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.572602: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-23780   [014] d..1.   568.573542: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.573622: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.573626: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [000] d..1.   568.587097: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.587902: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.588058: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.588096: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.588101: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.588990: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589105: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589116: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589122: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589145: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589286: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589316: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589322: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589332: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589353: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589382: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589665: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589682: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589686: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589690: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589693: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589703: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589708: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.589805: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-23780   [014] d..1.   568.591010: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.591122: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.591128: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+ QSGRenderThread-23778   [009] d..1.   568.591687: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.603645: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.604252: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.604328: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.604350: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.604353: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.604792: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.604875: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.604885: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.604892: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.604909: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.604997: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605023: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605030: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605035: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605064: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605094: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605479: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605496: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605507: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605511: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605513: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605525: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605530: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.605633: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-23780   [014] d..1.   568.606731: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.606811: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.606816: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+ QSGRenderThread-23778   [009] d..1.   568.607387: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [005] d..1.   568.620165: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.620559: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.620617: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.620633: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.620636: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621081: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621127: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621135: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621141: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621153: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621220: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621237: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621247: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621252: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621294: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621309: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621511: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621540: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621551: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621559: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621564: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621588: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621598: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.621719: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-23780   [014] d..1.   568.622040: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.622093: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [007] d..1.   568.622097: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+ QSGRenderThread-23778   [009] d..1.   568.622644: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.637153: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.637830: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.637941: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.637962: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.637965: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.638572: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.638621: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.638625: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.638628: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.638635: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.638670: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.638682: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.638684: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.638687: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.638695: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.638706: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.639178: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.639249: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.639253: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.639257: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.639259: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.639269: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.639274: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.639373: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-23780   [014] d..1.   568.640480: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [002] d..1.   568.640573: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [002] d..1.   568.640579: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+ QSGRenderThread-23778   [009] d..1.   568.641031: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.653690: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.654174: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.654314: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.654346: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.654350: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655014: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655092: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655103: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655109: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655137: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655264: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655291: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655299: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655305: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655333: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655368: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655782: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655813: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655821: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655829: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655834: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655862: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655871: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.655965: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-23780   [014] d..1.   568.656804: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [002] d..1.   568.656901: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [002] d..1.   568.656907: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.670466: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.671044: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.671150: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.671181: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.671185: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.671902: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.671972: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.671975: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.671978: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.671987: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672039: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672060: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672064: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672066: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672094: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672118: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672552: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672568: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672572: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672574: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672576: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672585: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672589: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.672666: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-23780   [014] d..1.   568.673535: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [002] d..1.   568.673645: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [002] d..1.   568.673652: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.687532: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.688301: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.688426: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.688454: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.688456: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.688872: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.688923: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.688927: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.688929: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.688937: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.688972: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.688984: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.688987: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.688989: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.688998: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.689016: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.689462: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.689478: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.689482: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.689485: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.689487: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.689499: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.689503: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.689587: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-23780   [014] d..1.   568.690586: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [002] d..1.   568.690712: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [002] d..1.   568.690720: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.703732: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.704186: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.704370: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.704402: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.704405: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705122: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705254: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705266: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705274: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705300: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705406: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705444: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705452: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705458: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705491: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705527: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705877: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705907: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705916: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705924: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705929: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705949: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.705958: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.706066: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.720368: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-10490   [002] d..1.   568.727672: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [012] d..1.   568.727736: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [012] d..1.   568.727741: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-10534   [010] d..1.   568.727765: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.727959: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.727964: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [012] d..1.   568.728298: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [012] d..1.   568.728300: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.728316: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.728320: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+ QSGRenderThread-10488   [013] d..1.   568.728323: rpm_resume: 0000:03:00.0 flags-4 cnt-8  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.728817: rpm_resume: 0000:03:00.0 flags-4 cnt-9  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.728913: rpm_resume: 0000:03:00.0 flags-4 cnt-8  dep-0  auto-0 p-0 irq-0 child-0
+ QSGRenderThread-10532   [005] d..1.   568.728987: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.729020: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.729025: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.729181: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.729205: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.729257: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.729327: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.729335: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.729396: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.729400: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.729403: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.729408: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.729548: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.729565: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.729574: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.729575: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730123: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730125: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730233: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730235: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730329: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730332: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.730349: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.730350: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730493: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730500: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730538: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730559: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730561: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730586: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730590: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730593: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730597: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730625: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.730641: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.730647: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.730648: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.730682: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.730858: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.730862: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.730862: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731071: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.731105: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.731111: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.731112: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731388: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731436: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731440: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731443: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731457: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731491: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731500: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731503: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731505: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731514: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731522: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731696: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731708: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731711: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731714: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731716: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731723: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731727: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.731822: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.736805: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.736932: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.736953: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.736961: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.736962: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737216: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.737229: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.737233: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.737234: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737357: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737397: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737406: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737409: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737415: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737445: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737453: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737456: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737457: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737470: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737481: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737698: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737709: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737714: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737718: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737719: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.737722: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.737729: rpm_resume: 0000:03:00.0 flags-4 cnt-8  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737737: rpm_resume: 0000:03:00.0 flags-4 cnt-8  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737740: rpm_resume: 0000:03:00.0 flags-4 cnt-8  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.737817: rpm_resume: 0000:03:00.0 flags-4 cnt-8  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.737894: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.738315: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.738318: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.738440: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.738766: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.738769: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.738865: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.739154: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.739155: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.739206: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.739467: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.739468: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.739511: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.739766: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.739766: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.739812: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.740066: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.740067: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.740096: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.744751: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.744758: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.744759: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.744790: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.744811: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.744812: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              qs-10265   [004] d..1.   568.744846: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-10534   [010] d..1.   568.746328: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [012] d..1.   568.746377: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [012] d..1.   568.746379: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+        qs:gdrv0-10490   [002] d..1.   568.747037: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [012] d..1.   568.747086: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+          qs:cs0-10397   [012] d..1.   568.747089: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [002] d..1.   568.751993: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   568.752057: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   568.752061: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [002] d..1.   568.752621: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.753523: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.753727: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.753731: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.753875: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.755628: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.755629: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.755910: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.757512: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.757534: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.757541: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.757542: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.757747: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.757759: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.757762: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [014] d..1.   568.757763: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.757975: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758014: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758018: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758021: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758028: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758049: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758062: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758066: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758068: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758081: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758089: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758330: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758342: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758346: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758349: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758351: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758360: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758364: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [006] d..1.   568.758423: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.770188: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.770604: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.770682: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.770716: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.770719: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.771476: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.771519: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.771532: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.771533: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772019: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772048: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772052: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772055: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772060: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772078: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772084: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772088: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772090: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772103: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772109: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772229: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772243: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772248: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772252: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772255: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772275: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772279: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.772387: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.787727: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.788444: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.788544: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.788577: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.788580: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.789341: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.789379: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.789392: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.789394: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.789750: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.789875: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.789883: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.789890: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.789904: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.789964: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.789980: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.789988: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.789993: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.790015: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.790036: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.790426: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.790457: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.790467: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.790474: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.790479: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.790502: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.790516: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.790688: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.804196: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.804903: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.804963: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.804981: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.804983: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.805449: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.805471: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.805477: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.805477: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.805653: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.805784: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.805796: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.805804: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.805824: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.805919: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.805943: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.805950: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.805956: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.805983: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.806012: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.806306: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.806337: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.806346: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.806353: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.806359: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.806379: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.806388: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.806553: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.820387: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.821116: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.821272: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.821305: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.821350: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.821354: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.822185: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.822195: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.822343: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.823494: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.823534: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.823539: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.823540: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.823768: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.823849: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.823857: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.823864: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.823888: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.823932: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.823942: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.823945: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.823947: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.823956: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.823968: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.824143: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.824155: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.824165: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.824168: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.824169: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.824178: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.824182: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.824260: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.837039: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.837869: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.838019: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.838059: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.838063: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.838875: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.838919: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.838932: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.838934: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839429: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839514: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839517: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839521: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839528: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839565: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839578: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839581: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839583: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839591: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839602: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839783: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839815: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839824: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839832: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839837: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839858: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.839868: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.840048: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.854019: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.854787: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.854792: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.854921: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.854969: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.856812: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.856890: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.856919: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.856923: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.857638: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.857639: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.857684: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   568.857704: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.857815: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.857914: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.857936: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.857939: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.857948: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.857987: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858018: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858022: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858024: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858038: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858059: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858439: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858474: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858483: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858491: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858496: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858517: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858527: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.858699: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   568.870263: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [002] d..1.   569.252111: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   569.252279: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   569.252293: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [002] d..1.   569.253075: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.253816: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   569.253960: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   569.253993: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   569.253997: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.254867: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.254953: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.254962: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.254966: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.254978: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255032: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255056: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255063: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255069: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255110: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255134: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255529: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255581: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255593: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255603: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255609: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255634: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255645: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.255837: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.270481: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [002] d..1.   569.752413: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   569.752540: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   569.752544: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [002] d..1.   569.753029: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.753854: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   569.753914: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   569.753928: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   569.753929: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754306: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754389: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754397: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754404: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754420: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754479: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754500: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754507: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754513: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754534: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754553: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754839: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754870: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754880: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754888: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754893: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754922: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.754931: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.755019: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   569.770490: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.914572: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.914592: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.914821: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.915059: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.915061: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.915142: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.915354: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.915357: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.915419: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.915619: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.915621: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.915681: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.915850: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.915852: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.915912: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.916086: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.916089: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.916155: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.916429: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.916431: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.916489: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.916686: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.916688: rpm_resume: 0000:03:00.0 flags-4 cnt-7  dep-0  auto-0 p-0 irq-0 child-0
+              bb-12175   [010] d..1.   569.916717: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+          <idle>-0       [001] d.h2.   569.962748: rpm_suspend: 3-5 flags-9 cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+  kworker/u64:15-16064   [003] d..1.   569.962898: rpm_suspend: 3-5 flags-a cnt-0  dep-0  auto-1 p-0 irq-0 child-0
+           kitty-12628   [002] d..1.   570.251731: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   570.251822: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+       kitty:cs0-12663   [012] d..1.   570.251832: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+           kitty-12628   [013] d..1.   570.252582: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.253142: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   570.253205: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   570.253228: rpm_resume: 0000:03:00.0 flags-4 cnt-5  dep-0  auto-0 p-0 irq-0 child-0
+     wayfire:cs0-10108   [008] d..1.   570.253231: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.253656: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.253703: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.253709: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.253712: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.253723: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.253750: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.253763: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.253766: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.253769: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.253780: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.253792: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.254017: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.254032: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.254037: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.254040: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.254043: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.254053: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.254058: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.254176: rpm_resume: 0000:03:00.0 flags-4 cnt-6  dep-0  auto-0 p-0 irq-0 child-0
+         wayfire-10105   [014] d..1.   570.270124: rpm_resume: 0000:03:00.0 flags-4 cnt-4  dep-0  auto-0 p-0 irq-0 child-0
+         python3-23922   [006] .....   570.388317: hda_get_response: [0000:03:00.6:0] val=0x00000000

@@ -1,0 +1,112 @@
+{
+  "control_cycles": [
+    {
+      "bind_err": "",
+      "bind_rc": 0,
+      "cycle": 1,
+      "debug_locks_after": 1,
+      "fault_error": null,
+      "kasan_hits": 0,
+      "tainted_after": 0,
+      "unbind_err": "",
+      "unbind_rc": 0,
+      "wedged": false
+    },
+    {
+      "bind_err": "",
+      "bind_rc": 0,
+      "cycle": 2,
+      "debug_locks_after": 1,
+      "fault_error": null,
+      "kasan_hits": 0,
+      "tainted_after": 0,
+      "unbind_err": "",
+      "unbind_rc": 0,
+      "wedged": false
+    },
+    {
+      "bind_err": "",
+      "bind_rc": 0,
+      "cycle": 3,
+      "debug_locks_after": 1,
+      "fault_error": null,
+      "kasan_hits": 0,
+      "tainted_after": 0,
+      "unbind_err": "",
+      "unbind_rc": 0,
+      "wedged": false
+    },
+    {
+      "bind_err": "",
+      "bind_rc": 0,
+      "cycle": 4,
+      "debug_locks_after": 1,
+      "fault_error": null,
+      "kasan_hits": 0,
+      "tainted_after": 0,
+      "unbind_err": "",
+      "unbind_rc": 0,
+      "wedged": false
+    },
+    {
+      "bind_err": "",
+      "bind_rc": 0,
+      "cycle": 5,
+      "debug_locks_after": 1,
+      "fault_error": null,
+      "kasan_hits": 0,
+      "tainted_after": 0,
+      "unbind_err": "",
+      "unbind_rc": 0,
+      "wedged": false
+    }
+  ],
+  "dry_run": false,
+  "pipewire_holders": [],
+  "preflight": {
+    "conexant_intree": "Y",
+    "debug_locks_before": 1,
+    "kasan_enabled": true,
+    "oot_modules": [],
+    "tainted_before": 0,
+    "tas5805m_loaded": false,
+    "uname_r": "7.4.0-vanilla-dbg",
+    "uname_v": "#dbg1.lunnen.16 SMP PREEMPT_DYNAMIC Mon Dec 28 11:58:16 UTC 2026"
+  },
+  "profile": "loaded",
+  "repro": {
+    "bind_rc": -1,
+    "delay_ms": 0,
+    "error": "",
+    "has_freer_stack": true,
+    "has_reader_stack": true,
+    "kasan_in_conexant": true,
+    "reproduced": true,
+    "round": 1,
+    "stop": true,
+    "unbind_rc": 0,
+    "wedged": false
+  },
+  "repro_attempts": [
+    {
+      "bind_rc": -1,
+      "delay_ms": 0,
+      "error": "",
+      "reproduced": true,
+      "round": 1,
+      "unbind_rc": 0,
+      "wedged": false
+    }
+  ],
+  "run_dir": "/home/anonymous/tmp/scratch/lunnen/run/a5-codec-rpm-uaf-20261228T143729Z",
+  "run_id": "a5-codec-rpm-uaf-20261228T143729Z",
+  "scenario": "a5-codec-rpm-uaf",
+  "trace_path": "/home/anonymous/tmp/scratch/lunnen/run/a5-codec-rpm-uaf-20261228T143729Z/trace.jsonl",
+  "user": "anonymous",
+  "verdict": {
+    "ok": true,
+    "path": "/home/anonymous/tmp/scratch/lunnen/run/a5-codec-rpm-uaf-20261228T143729Z/verdict.json",
+    "violations": []
+  },
+  "violations": []
+}

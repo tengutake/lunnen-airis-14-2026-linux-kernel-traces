@@ -1,0 +1,14 @@
+{
+  "scenario": "a5-pci-unbind",
+  "run_id": "a5-pci-unbind-20261229T085914Z",
+  "pci_addr": "0000:03:00.6",
+  "uname_r": "7.4.0-vanilla-dbg",
+  "uname_v": "#dbg1.lunnen.16 SMP PREEMPT_DYNAMIC Mon Dec 28 11:58:16 UTC 2026",
+  "tainted_before": 0,
+  "tainted_after": 32,
+  "debug_locks_before": 1,
+  "debug_locks_after": 0,
+  "kasan_blocks_count": 1,
+  "oops_count": 0,
+  "wedged": false
+}

@@ -1,0 +1,286 @@
+{
+  "collection_status": "COMPLETED",
+  "debug_locks_after": 1,
+  "dmesg_before_ts": 2471.57632,
+  "dmesg_faults": [],
+  "preconditions": {
+    "capture_source": "mimi",
+    "checks": [
+      {
+        "detail": "debug_locks is 1",
+        "name": "debug_locks",
+        "ok": true,
+        "required": true
+      },
+      {
+        "detail": "0 permanent HDA controller degradation lines",
+        "name": "boot_hda_degradation",
+        "ok": true,
+        "required": true
+      },
+      {
+        "detail": "/usr/sbin/alsactl",
+        "name": "binary:alsactl",
+        "ok": true,
+        "required": true
+      },
+      {
+        "detail": "/usr/bin/aplay",
+        "name": "binary:aplay",
+        "ok": true,
+        "required": true
+      },
+      {
+        "detail": "/usr/bin/arecord",
+        "name": "binary:arecord",
+        "ok": true,
+        "required": true
+      },
+      {
+        "detail": "bound: /sys/bus/hdaudio/drivers/snd_hda_codec_atihdmi/hdaudioC0D0",
+        "name": "hdmi_bound",
+        "ok": true,
+        "required": true
+      },
+      {
+        "detail": "PipeWire user units active",
+        "name": "pipewire",
+        "ok": true,
+        "required": true
+      },
+      {
+        "detail": "ok at http://192.168.18.6:7341",
+        "name": "mimi",
+        "ok": true,
+        "required": true
+      }
+    ],
+    "debug_locks_before": 1,
+    "hdmi_bound": true,
+    "snd_hda_codec_atihdmi_srcversion": "3E61FE61763922DA64AC036",
+    "snd_hda_codec_hdmi_srcversion": "F1368DE3EDF0A55F43D24CE",
+    "track_a_srcversions": {
+      "snd_hda_codec": {
+        "expected": "",
+        "live": "A0FF7919F08DE56353D80C8"
+      },
+      "snd_hda_codec_atihdmi": {
+        "expected": "",
+        "live": "3E61FE61763922DA64AC036"
+      },
+      "snd_hda_codec_conexant": {
+        "expected": "",
+        "live": "A4F7CD6E334806C1BD434C7"
+      },
+      "snd_hda_codec_generic": {
+        "expected": "",
+        "live": "CE5898AEAA114E5EFBDC9B9"
+      },
+      "snd_hda_codec_hdmi": {
+        "expected": "",
+        "live": "F1368DE3EDF0A55F43D24CE"
+      },
+      "snd_hda_core": {
+        "expected": "",
+        "live": "F477955F3E55B3757765CEE"
+      },
+      "snd_hda_scodec_tas5805m": {
+        "expected": "",
+        "live": "3011B2F0B2A9C2E974CF609"
+      }
+    },
+    "uname_r": "7.4.0-lunnen-dbg"
+  },
+  "profile": "loaded",
+  "run_dir": "/home/anonymous/tmp/scratch/lunnen/run/hdmi-eld-20261231T031035Z",
+  "run_id": "hdmi-eld-20261231T031035Z",
+  "stage3_manifest": "",
+  "step1_connect": {
+    "active_eld_count": 1,
+    "active_elds": [
+      {
+        "codec_pin_nid": "0x5",
+        "eld_valid": true,
+        "file": "eld#0.1",
+        "monitor_name": "AAA",
+        "monitor_present": true,
+        "sad_count": "3"
+      }
+    ],
+    "active_pcm": 7,
+    "amixer_err": "",
+    "amixer_rc": 0,
+    "eld_ctls": {
+      "3": 6,
+      "7": 12,
+      "8": 18
+    },
+    "elds": [
+      {
+        "codec_pin_nid": "0x3",
+        "eld_valid": false,
+        "file": "eld#0.0",
+        "monitor_name": "",
+        "monitor_present": false,
+        "sad_count": "0"
+      },
+      {
+        "codec_pin_nid": "0x5",
+        "eld_valid": true,
+        "file": "eld#0.1",
+        "monitor_name": "AAA",
+        "monitor_present": true,
+        "sad_count": "3"
+      },
+      {
+        "codec_pin_nid": "0x7",
+        "eld_valid": false,
+        "file": "eld#0.2",
+        "monitor_name": "",
+        "monitor_present": false,
+        "sad_count": "0"
+      }
+    ],
+    "jack_ctls": {
+      "3": 1,
+      "7": 7,
+      "8": 13
+    }
+  },
+  "step2_hotplug": {
+    "eld_or_jack_events": [
+      {
+        "line": "node hw:0, #12 (3,7,0,ELD,0) VALUE INFO",
+        "mono_s": 2380.7097
+      },
+      {
+        "line": "node hw:0, #7 (0,0,0,HDMI/DP,pcm=7 Jack,0) VALUE",
+        "mono_s": 2380.7102
+      },
+      {
+        "line": "node hw:0, #12 (3,7,0,ELD,0) VALUE INFO",
+        "mono_s": 2385.8513
+      },
+      {
+        "line": "node hw:0, #7 (0,0,0,HDMI/DP,pcm=7 Jack,0) VALUE",
+        "mono_s": 2385.8513
+      }
+    ],
+    "post_hotplug_active_elds": 1,
+    "post_hotplug_pcm": 7,
+    "total_events": 4
+  },
+  "step3_unbind_cycles": [
+    {
+      "active_eld_count": 1,
+      "active_pcm": 7,
+      "bind": {
+        "elapsed_ms": 76.27,
+        "hung": false,
+        "rc": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "bound_after_unbind": false,
+      "cycle": 1,
+      "debug_locks": 1,
+      "dmesg_faults": [],
+      "eld_ctls": {
+        "3": 29,
+        "7": 35,
+        "8": 41
+      },
+      "unbind": {
+        "elapsed_ms": 98.3,
+        "hung": false,
+        "rc": 0,
+        "stderr": "",
+        "stdout": ""
+      }
+    },
+    {
+      "active_eld_count": 1,
+      "active_pcm": 7,
+      "bind": {
+        "elapsed_ms": 64.26,
+        "hung": false,
+        "rc": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "bound_after_unbind": false,
+      "cycle": 2,
+      "debug_locks": 1,
+      "dmesg_faults": [],
+      "eld_ctls": {
+        "3": 50,
+        "7": 56,
+        "8": 62
+      },
+      "unbind": {
+        "elapsed_ms": 92.9,
+        "hung": false,
+        "rc": 0,
+        "stderr": "",
+        "stdout": ""
+      }
+    },
+    {
+      "active_eld_count": 1,
+      "active_pcm": 7,
+      "bind": {
+        "elapsed_ms": 68.76,
+        "hung": false,
+        "rc": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "bound_after_unbind": false,
+      "cycle": 3,
+      "debug_locks": 1,
+      "dmesg_faults": [],
+      "eld_ctls": {
+        "3": 71,
+        "7": 77,
+        "8": 83
+      },
+      "unbind": {
+        "elapsed_ms": 116.68,
+        "hung": false,
+        "rc": 0,
+        "stderr": "",
+        "stdout": ""
+      }
+    }
+  ],
+  "step4_playback": {
+    "acoustic": {
+      "baseline_bin_db": -119.76,
+      "baseline_rms_dbfs": -71.92,
+      "detected": true,
+      "flank_noise_db": -123.73,
+      "frames": 60096,
+      "min_snr_db": 10.0,
+      "min_vs_baseline_db": 8.0,
+      "sample_rate": 16000,
+      "tone_bin_db": -105.83,
+      "tone_freq_hz": 1000.0,
+      "tone_rms_dbfs": -73.35,
+      "tone_snr_db": 17.9,
+      "tone_vs_baseline_db": 13.93
+    },
+    "aplay_err": "",
+    "aplay_rc": 0,
+    "arecord_err": "",
+    "arecord_rc": 0,
+    "attempts": 1,
+    "capture_source": "mimi",
+    "detection_method": "mic_acoustic_auto",
+    "device": "plughw:0,7",
+    "mic_device": "mimi",
+    "mimi_url": "http://192.168.18.6:7341",
+    "pass": true
+  },
+  "ts_utc": "2026-12-31T03:11:02.799490+00:00",
+  "violations": []
+}

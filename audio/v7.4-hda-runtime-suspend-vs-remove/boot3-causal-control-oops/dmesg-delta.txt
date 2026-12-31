@@ -1,0 +1,121 @@
+[  121.181943] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  121.184034] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  121.184043] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  121.184048] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  121.184053] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  121.184056] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  121.184060] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  121.184064] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  121.195994] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input16
+[  121.197890] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input17
+[  121.504342] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  121.506774] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  121.506782] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  121.506785] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  121.506787] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  121.506788] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  121.506791] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  121.506793] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  121.513814] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input18
+[  121.514141] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input19
+[  121.802368] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  121.803356] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  121.803362] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  121.803365] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  121.803367] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  121.803369] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  121.803371] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  121.803373] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  121.810887] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input20
+[  121.811210] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input21
+[  122.078701] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  122.079756] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  122.079760] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  122.079763] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  122.079765] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  122.079767] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  122.079769] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  122.079771] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  122.087606] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input22
+[  122.088014] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input23
+[  122.374699] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  122.375962] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  122.375970] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  122.375976] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  122.375980] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  122.375984] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  122.375988] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  122.375992] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  122.384800] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input24
+[  122.385402] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input25
+[  122.703685] Oops: general protection fault, probably for non-canonical address 0xdffffc00000002fc: 0000 [#1] SMP KASAN NOPTI
+[  122.703705] KASAN: probably user-memory-access in range [0x00000000000017e0-0x00000000000017e7]
+[  122.703714] CPU: 11 UID: 0 PID: 12521 Comm: kworker/u64:15 Kdump: loaded Not tainted 7.4.0-vanilla-dbg #dbg1.lunnen.16 PREEMPT(lazy) 
+[  122.703721] Hardware name: Lunnen LL4FAWG03/LL4FAWG03, BIOS 8.07 06/23/2026
+[  122.703726] Workqueue: pm pm_runtime_work
+[  122.703741] RIP: 0010:cx_suspend+0x54/0xc0 [snd_hda_codec_conexant]
+[  122.703751] Code: 11 00 75 78 48 8b 90 b0 07 00 00 48 b9 00 00 00 00 00 fc ff df 48 8d ba e0 17 00 00 4c 8d 82 e4 17 00 00 48 89 fe 48 c1 ee 03 <0f> b6 0c 0e 84 c9 74 05 80 f9 03 7e 26 8b b2 e0 17 00 00 48 89 c7
+[  122.703756] RSP: 0018:ffffc900042379c8 EFLAGS: 00010216
+[  122.703762] RAX: ffff888120656000 RBX: ffff888120656000 RCX: dffffc0000000000
+[  122.703766] RDX: 0000000000000000 RSI: 00000000000002fc RDI: 00000000000017e0
+[  122.703769] RBP: ffffc900042379e0 R08: 00000000000017e4 R09: 0000000000000000
+[  122.703772] R10: 0000000000000000 R11: 0000000000000000 R12: ffff888120656000
+[  122.703775] R13: ffffffffc224d220 R14: ffffffffc1940aa0 R15: ffffffffc1940aa0
+[  122.703778] FS:  0000000000000000(0000) GS:ffff88881bf4c000(0000) knlGS:0000000000000000
+[  122.703782] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  122.703785] CR2: 000078afc1389000 CR3: 0000000117651000 CR4: 0000000000f50ef0
+[  122.703789] PKRU: 55555554
+[  122.703792] Call Trace:
+[  122.703794]  <TASK>
+[  122.703798]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  122.703814]  ? __kasan_check_write+0x14/0x30
+[  122.703822]  hda_call_codec_suspend+0xad/0x3e0 [snd_hda_codec]
+[  122.703835]  ? _raw_spin_unlock_irq+0x27/0x70
+[  122.703843]  ? __kasan_check_read+0x11/0x20
+[  122.703848]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  122.703860]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  122.703871]  hda_codec_runtime_suspend+0x49/0x1e0 [snd_hda_codec]
+[  122.703883]  ? _raw_spin_unlock_irq+0x27/0x70
+[  122.703888]  __rpm_callback+0xb2/0x3d0
+[  122.703894]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  122.703906]  rpm_callback+0x106/0x190
+[  122.703912]  rpm_suspend+0x26b/0x13e0
+[  122.703917]  ? __pfx_rpm_suspend+0x10/0x10
+[  122.703922]  ? do_raw_spin_lock+0x121/0x270
+[  122.703928]  ? __pfx_do_raw_spin_lock+0x10/0x10
+[  122.703933]  ? pm_runtime_work+0x1f/0x130
+[  122.703938]  ? _raw_spin_lock_irq+0x70/0x80
+[  122.703944]  pm_runtime_work+0x107/0x130
+[  122.703949]  process_one_work+0x9c0/0x1860
+[  122.703956]  ? __lock_acquire+0x55e/0x27f0
+[  122.703962]  ? __pfx_process_one_work+0x10/0x10
+[  122.703968]  ? __kasan_check_write+0x14/0x30
+[  122.703972]  ? do_raw_spin_lock+0x121/0x270
+[  122.703978]  ? assign_work+0x183/0x590
+[  122.703983]  worker_thread+0x604/0x1020
+[  122.703990]  ? __pfx_worker_thread+0x10/0x10
+[  122.703996]  kthread+0x371/0x470
+[  122.704001]  ? calculate_sigpending+0x78/0xb0
+[  122.704008]  ? __pfx_kthread+0x10/0x10
+[  122.704013]  ret_from_fork+0x79c/0x9d0
+[  122.704019]  ? __pfx_ret_from_fork+0x10/0x10
+[  122.704023]  ? __kasan_check_read+0x11/0x20
+[  122.704028]  ? __switch_to+0x6b1/0xd90
+[  122.704034]  ? __pfx_kthread+0x10/0x10
+[  122.704039]  ret_from_fork_asm+0x1a/0x30
+[  122.704048]  </TASK>
+[  122.704051] Modules linked in: nf_conntrack_netlink xt_nat veth tcp_diag inet_diag snd_seq_dummy snd_hrtimer rfcomm xfrm_user xfrm_algo xt_CHECKSUM xt_MASQUERADE xt_conntrack ipt_REJECT nf_reject_ipv4 xt_set ip_set xt_tcpudp xt_addrtype nft_compat x_tables nft_chain_nat nf_nat nf_conntrack nf_defrag_ipv6 nf_defrag_ipv4 nf_tables bridge stp llc overlay qrtr algif_hash algif_skcipher af_alg bnep binfmt_misc intel_rapl_msr intel_rapl_common spd5118 regmap_i3c nls_iso8859_1 i3c snd_hda_codec_conexant snd_hda_codec_atihdmi snd_hda_codec_generic snd_hda_codec_hdmi edac_mce_amd btusb kvm_amd snd_hda_intel amdgpu btmtk snd_hda_codec btrtl kvm snd_hda_core btbcm irqbypass snd_intel_dspcfg snd_intel_sdw_acpi uvcvideo btintel mt7921e snd_hwdep videobuf2_vmalloc uvc rapl mt7921_common videobuf2_memops bluetooth videobuf2_v4l2 snd_pcm mt792x_lib amdxdna videobuf2_common snd_seq_midi mt76_connac_lib snd_seq_midi_event drm_buddy amd_pmf videodev amdxcp mt76 snd_rawmidi drm_panel_backlight_quirks amdtee wmi_bmof mc drm_ttm_helper
+[  122.704164]  mac80211 snd_seq amd_sfh ttm tee snd_seq_device drm_exec drm_suballoc_helper snd_timer gpu_sched cfg80211 drm_display_helper cec snd libarc4 i2c_piix4 rc_core amd_pmc k10temp i2c_algo_bit i2c_smbus soundcore joydev input_leds mac_hid sch_fq nvme_fabrics efi_pstore hid_multitouch hid_generic nvme gpio_keys aesni_intel gf128mul nvme_core i2c_hid_acpi video i2c_hid hid nvme_keyring nvme_auth ccp wmi soc_button_array serio_raw lp ppdev msr parport tcp_bbr dmi_sysfs autofs4
+[  122.704237] ---[ end trace 0000000000000000 ]---
+[  122.874162] RIP: 0010:cx_suspend+0x54/0xc0 [snd_hda_codec_conexant]
+[  122.874192] Code: 11 00 75 78 48 8b 90 b0 07 00 00 48 b9 00 00 00 00 00 fc ff df 48 8d ba e0 17 00 00 4c 8d 82 e4 17 00 00 48 89 fe 48 c1 ee 03 <0f> b6 0c 0e 84 c9 74 05 80 f9 03 7e 26 8b b2 e0 17 00 00 48 89 c7
+[  122.874201] RSP: 0018:ffffc900042379c8 EFLAGS: 00010216
+[  122.874212] RAX: ffff888120656000 RBX: ffff888120656000 RCX: dffffc0000000000
+[  122.874218] RDX: 0000000000000000 RSI: 00000000000002fc RDI: 00000000000017e0
+[  122.874223] RBP: ffffc900042379e0 R08: 00000000000017e4 R09: 0000000000000000
+[  122.874229] R10: 0000000000000000 R11: 0000000000000000 R12: ffff888120656000
+[  122.874234] R13: ffffffffc224d220 R14: ffffffffc1940aa0 R15: ffffffffc1940aa0
+[  122.874618] FS:  0000000000000000(0000) GS:ffff88881be4c000(0000) knlGS:0000000000000000
+[  122.874639] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  122.874645] CR2: 000078afc09b7000 CR3: 000000025b2cc000 CR4: 0000000000f50ef0
+[  122.874653] PKRU: 55555554

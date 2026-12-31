@@ -1,0 +1,263 @@
+[  114.848694] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  114.850135] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  114.850145] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  114.850148] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  114.850150] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  114.850152] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  114.850155] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  114.850157] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  114.862160] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input16
+[  114.863068] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input17
+[  115.160681] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  115.161904] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  115.161909] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  115.161912] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  115.161914] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  115.161916] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  115.161918] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  115.161920] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  115.169832] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input18
+[  115.170415] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input19
+[  115.519613] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  115.520819] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  115.520828] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  115.520833] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  115.520837] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  115.520840] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  115.520843] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  115.520847] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  115.528543] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input20
+[  115.530734] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input21
+[  115.738692] ==================================================================
+[  115.738704] BUG: KASAN: slab-use-after-free in cx_auto_turn_eapd+0x170/0x180 [snd_hda_codec_conexant]
+[  115.738712] Read of size 2 at addr ffff8883b47097e4 by task kworker/u64:1/122
+
+[  115.738719] CPU: 0 UID: 0 PID: 122 Comm: kworker/u64:1 Kdump: loaded Not tainted 7.4.0-vanilla-dbg #dbg1.lunnen.16 PREEMPT(lazy) 
+[  115.738723] Hardware name: Lunnen LL4FAWG03/LL4FAWG03, BIOS 8.07 06/23/2026
+[  115.738724] Workqueue: pm pm_runtime_work
+[  115.738732] Call Trace:
+[  115.738734]  <TASK>
+[  115.738735]  dump_stack_lvl+0x86/0xd0
+[  115.738739]  ? cx_auto_turn_eapd+0x170/0x180 [snd_hda_codec_conexant]
+[  115.738742]  print_report+0x15b/0x4ec
+[  115.738745]  ? cx_auto_turn_eapd+0x170/0x180 [snd_hda_codec_conexant]
+[  115.738747]  ? __virt_addr_valid+0x26c/0x510
+[  115.738750]  ? kasan_complete_mode_report_info+0x80/0x220
+[  115.738754]  ? cx_auto_turn_eapd+0x170/0x180 [snd_hda_codec_conexant]
+[  115.738756]  kasan_report+0x115/0x1e0
+[  115.738758]  ? cx_auto_turn_eapd+0x170/0x180 [snd_hda_codec_conexant]
+[  115.738760]  __asan_report_load2_noabort+0x14/0x30
+[  115.738762]  cx_auto_turn_eapd+0x170/0x180 [snd_hda_codec_conexant]
+[  115.738765]  ? __pfx_cx_auto_turn_eapd+0x10/0x10 [snd_hda_codec_conexant]
+[  115.738768]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  115.738776]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  115.738781]  cx_suspend+0x74/0xc0 [snd_hda_codec_conexant]
+[  115.738783]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  115.738792]  ? __kasan_check_write+0x14/0x30
+[  115.738794]  hda_call_codec_suspend+0xad/0x3e0 [snd_hda_codec]
+[  115.738801]  ? _raw_spin_unlock_irq+0x27/0x70
+[  115.738806]  ? __kasan_check_read+0x11/0x20
+[  115.738807]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  115.738812]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  115.738818]  hda_codec_runtime_suspend+0x49/0x1e0 [snd_hda_codec]
+[  115.738823]  ? _raw_spin_unlock_irq+0x27/0x70
+[  115.738825]  __rpm_callback+0xb2/0x3d0
+[  115.738827]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  115.738833]  rpm_callback+0x106/0x190
+[  115.738835]  rpm_suspend+0x26b/0x13e0
+[  115.738837]  ? __pfx_rpm_suspend+0x10/0x10
+[  115.738838]  ? do_raw_spin_lock+0x121/0x270
+[  115.738842]  ? __pfx_do_raw_spin_lock+0x10/0x10
+[  115.738843]  ? pm_runtime_work+0x1f/0x130
+[  115.738845]  ? _raw_spin_lock_irq+0x70/0x80
+[  115.738847]  pm_runtime_work+0x107/0x130
+[  115.738849]  process_one_work+0x9c0/0x1860
+[  115.738853]  ? __lock_acquire+0x55e/0x27f0
+[  115.738856]  ? __pfx_process_one_work+0x10/0x10
+[  115.738857]  ? __kasan_check_write+0x14/0x30
+[  115.738859]  ? do_raw_spin_lock+0x121/0x270
+[  115.738861]  ? assign_work+0x183/0x590
+[  115.738863]  worker_thread+0x604/0x1020
+[  115.738866]  ? __pfx_worker_thread+0x10/0x10
+[  115.738868]  kthread+0x371/0x470
+[  115.738871]  ? calculate_sigpending+0x78/0xb0
+[  115.738874]  ? __pfx_kthread+0x10/0x10
+[  115.738876]  ret_from_fork+0x79c/0x9d0
+[  115.738879]  ? __pfx_ret_from_fork+0x10/0x10
+[  115.738880]  ? __kasan_check_read+0x11/0x20
+[  115.738882]  ? __switch_to+0x6b1/0xd90
+[  115.738885]  ? __pfx_kthread+0x10/0x10
+[  115.738887]  ret_from_fork_asm+0x1a/0x30
+[  115.738891]  </TASK>
+
+[  115.738915] Allocated by task 13620:
+[  115.738918]  kasan_save_stack+0x3a/0x70
+[  115.738921]  kasan_save_track+0x14/0x50
+[  115.738923]  kasan_save_alloc_info+0x39/0x60
+[  115.738925]  __kasan_kmalloc+0xa9/0xd0
+[  115.738926]  __kmalloc_cache_noprof+0x2ac/0x6a0
+[  115.738929]  cx_probe+0x131/0xef0 [snd_hda_codec_conexant]
+[  115.738932]  hda_codec_driver_probe+0x298/0x6b0 [snd_hda_codec]
+[  115.738937]  really_probe+0x1fd/0x900
+[  115.738941]  __driver_probe_device+0x246/0x430
+[  115.738942]  device_driver_attach+0x4a/0x150
+[  115.738944]  bind_store+0xd4/0x150
+[  115.738947]  drv_attr_store+0x67/0xf0
+[  115.738948]  sysfs_kf_write+0xe5/0x150
+[  115.738952]  kernfs_fop_write_iter+0x398/0x570
+[  115.738954]  vfs_write+0x54e/0x1120
+[  115.738957]  ksys_write+0x101/0x240
+[  115.738959]  __x64_sys_write+0x72/0xd0
+[  115.738960]  x64_sys_call+0x656/0x23d0
+[  115.738962]  do_syscall_64+0xe9/0x690
+[  115.738965]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+
+[  115.738968] Freed by task 13620:
+[  115.738970]  kasan_save_stack+0x3a/0x70
+[  115.738972]  kasan_save_track+0x14/0x50
+[  115.738974]  kasan_save_free_info+0x3b/0x60
+[  115.738975]  __kasan_slab_free+0x89/0xb0
+[  115.738977]  kfree+0x212/0x630
+[  115.738979]  snd_hda_gen_remove+0x1e0/0x2c0 [snd_hda_codec_generic]
+[  115.738983]  cx_remove+0x7d/0xc0 [snd_hda_codec_conexant]
+[  115.738985]  hda_codec_driver_remove+0x1b9/0x300 [snd_hda_codec]
+[  115.738990]  device_remove+0x129/0x190
+[  115.738992]  device_release_driver_internal+0x2d5/0x480
+[  115.738994]  device_driver_detach+0x39/0x60
+[  115.738996]  unbind_store+0xea/0x110
+[  115.738998]  drv_attr_store+0x67/0xf0
+[  115.738999]  sysfs_kf_write+0xe5/0x150
+[  115.739001]  kernfs_fop_write_iter+0x398/0x570
+[  115.739002]  vfs_write+0x54e/0x1120
+[  115.739004]  ksys_write+0x101/0x240
+[  115.739006]  __x64_sys_write+0x72/0xd0
+[  115.739007]  x64_sys_call+0x656/0x23d0
+[  115.739009]  do_syscall_64+0xe9/0x690
+[  115.739011]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+
+[  115.739014] The buggy address belongs to the object at ffff8883b4708000
+                which belongs to the cache kmalloc-part-11-8k of size 8192
+[  115.739016] The buggy address is located 6116 bytes inside of
+                freed 8192-byte region [ffff8883b4708000, ffff8883b470a000)
+
+[  115.739020] The buggy address belongs to the physical page:
+[  115.739022] page: refcount:0 mapcount:0 mapping:0000000000000000 index:0x0 pfn:0x3b4708
+[  115.739025] head: order:3 mapcount:0 entire_mapcount:0 nr_pages_mapped:0 pincount:0
+[  115.739026] flags: 0x17ffffc0000040(head|node=0|zone=2|lastcpupid=0x1fffff)
+[  115.739030] page_type: f5(slab)
+[  115.739033] raw: 0017ffffc0000040 ffff8881000588c0 dead000000000122 0000000000000000
+[  115.739034] raw: 0000000000000000 0000000200020002 00000000f5000000 0000000000000000
+[  115.739036] head: 0017ffffc0000040 ffff8881000588c0 dead000000000122 0000000000000000
+[  115.739037] head: 0000000000000000 0000000200020002 00000000f5000000 0000000000000000
+[  115.739038] head: 0017ffffc0000003 fffffffffffffe01 00000000ffffffff 00000000ffffffff
+[  115.739039] head: ffffffffffffffff 0000000000000000 00000000ffffffff 0000000000000008
+[  115.739040] page dumped because: kasan: bad access detected
+
+[  115.739042] Memory state around the buggy address:
+[  115.739044]  ffff8883b4709680: fb fb fb fb fb fb fb fb fb fb fb fb fb fb fb fb
+[  115.739045]  ffff8883b4709700: fb fb fb fb fb fb fb fb fb fb fb fb fb fb fb fb
+[  115.739047] >ffff8883b4709780: fb fb fb fb fb fb fb fb fb fb fb fb fb fb fb fb
+[  115.739048]                                                        ^
+[  115.739050]  ffff8883b4709800: fb fb fb fb fb fb fb fb fb fb fb fb fb fb fb fb
+[  115.739051]  ffff8883b4709880: fb fb fb fb fb fb fb fb fb fb fb fb fb fb fb fb
+[  115.739052] ==================================================================
+[  115.739061] Disabling lock debugging due to kernel taint
+[  115.877245] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  115.878688] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  115.878697] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  115.878702] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  115.878706] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  115.878709] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  115.878712] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  115.878716] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  115.885547] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input22
+[  115.885744] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input23
+[  116.268168] snd_hda_codec_conexant hdaudioC1D0: SN6180: BIOS auto-probing.
+[  116.269384] snd_hda_codec_conexant hdaudioC1D0: autoconfig for SN6180: line_outs=1 (0x17/0x0/0x0/0x0/0x0) type:speaker
+[  116.269401] snd_hda_codec_conexant hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[  116.269409] snd_hda_codec_conexant hdaudioC1D0:    hp_outs=1 (0x16/0x0/0x0/0x0/0x0)
+[  116.269414] snd_hda_codec_conexant hdaudioC1D0:    mono: mono_out=0x0
+[  116.269419] snd_hda_codec_conexant hdaudioC1D0:    inputs:
+[  116.269423] snd_hda_codec_conexant hdaudioC1D0:      Mic=0x19
+[  116.269428] snd_hda_codec_conexant hdaudioC1D0:      Internal Mic=0x1a
+[  116.275673] input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input24
+[  116.276348] input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:03:00.6/sound/card1/input25
+[  116.492887] Oops: general protection fault, probably for non-canonical address 0xdffffc00000002fc: 0000 [#1] SMP KASAN NOPTI
+[  116.492900] KASAN: probably user-memory-access in range [0x00000000000017e0-0x00000000000017e7]
+[  116.492905] CPU: 4 UID: 0 PID: 670 Comm: kworker/u64:6 Kdump: loaded Tainted: G    B               7.4.0-vanilla-dbg #dbg1.lunnen.16 PREEMPT(lazy) 
+[  116.492910] Tainted: [B]=BAD_PAGE
+[  116.492912] Hardware name: Lunnen LL4FAWG03/LL4FAWG03, BIOS 8.07 06/23/2026
+[  116.492914] Workqueue: pm pm_runtime_work
+[  116.492924] RIP: 0010:cx_suspend+0x54/0xc0 [snd_hda_codec_conexant]
+[  116.492930] Code: 11 00 75 78 48 8b 90 b0 07 00 00 48 b9 00 00 00 00 00 fc ff df 48 8d ba e0 17 00 00 4c 8d 82 e4 17 00 00 48 89 fe 48 c1 ee 03 <0f> b6 0c 0e 84 c9 74 05 80 f9 03 7e 26 8b b2 e0 17 00 00 48 89 c7
+[  116.492932] RSP: 0018:ffffc900033f79c8 EFLAGS: 00010216
+[  116.492935] RAX: ffff88811f8c6000 RBX: ffff88811f8c6000 RCX: dffffc0000000000
+[  116.492938] RDX: 0000000000000000 RSI: 00000000000002fc RDI: 00000000000017e0
+[  116.492939] RBP: ffffc900033f79e0 R08: 00000000000017e4 R09: 0000000000000000
+[  116.492941] R10: 0000000000000000 R11: 0000000000000000 R12: ffff88811f8c6000
+[  116.492942] R13: ffffffffc63c8220 R14: ffffffffc436baa0 R15: ffffffffc436baa0
+[  116.492944] FS:  0000000000000000(0000) GS:ffff8888339cc000(0000) knlGS:0000000000000000
+[  116.492946] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  116.492948] CR2: 00005b1a002b36a0 CR3: 000000069f2cc000 CR4: 0000000000f50ef0
+[  116.492949] PKRU: 55555554
+[  116.492951] Call Trace:
+[  116.492952]  <TASK>
+[  116.492954]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  116.492964]  ? __kasan_check_write+0x14/0x30
+[  116.492969]  hda_call_codec_suspend+0xad/0x3e0 [snd_hda_codec]
+[  116.492975]  ? __rpm_callback+0x18b/0x3d0
+[  116.492978]  ? _raw_spin_unlock_irq+0x27/0x70
+[  116.492983]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  116.492989]  ? __kasan_check_read+0x11/0x20
+[  116.492991]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  116.492997]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  116.493002]  hda_codec_runtime_suspend+0x49/0x1e0 [snd_hda_codec]
+[  116.493008]  ? _raw_spin_unlock_irq+0x27/0x70
+[  116.493011]  __rpm_callback+0xb2/0x3d0
+[  116.493014]  ? __pfx_hda_codec_runtime_suspend+0x10/0x10 [snd_hda_codec]
+[  116.493019]  rpm_callback+0x106/0x190
+[  116.493022]  rpm_suspend+0x26b/0x13e0
+[  116.493024]  ? __pfx_rpm_suspend+0x10/0x10
+[  116.493027]  ? do_raw_spin_lock+0x121/0x270
+[  116.493031]  ? __pfx_do_raw_spin_lock+0x10/0x10
+[  116.493034]  ? finish_task_switch.isra.0+0x224/0xc10
+[  116.493038]  ? pm_runtime_work+0x1f/0x130
+[  116.493040]  ? _raw_spin_lock_irq+0x70/0x80
+[  116.493043]  pm_runtime_work+0x107/0x130
+[  116.493046]  process_one_work+0x9c0/0x1860
+[  116.493050]  ? __schedule+0x34a5/0x7ab0
+[  116.493053]  ? trace_hardirqs_on+0x24/0x1a0
+[  116.493057]  ? sysvec_apic_timer_interrupt+0x13/0xd0
+[  116.493062]  ? __pfx_process_one_work+0x10/0x10
+[  116.493065]  ? __kasan_check_write+0x14/0x30
+[  116.493067]  ? do_raw_spin_lock+0x121/0x270
+[  116.493070]  ? assign_work+0x183/0x590
+[  116.493072]  worker_thread+0x604/0x1020
+[  116.493075]  ? trace_hardirqs_on+0x24/0x1a0
+[  116.493077]  ? do_raw_spin_unlock+0x59/0x230
+[  116.493080]  ? __pfx_worker_thread+0x10/0x10
+[  116.493083]  kthread+0x371/0x470
+[  116.493086]  ? calculate_sigpending+0x78/0xb0
+[  116.493090]  ? __pfx_kthread+0x10/0x10
+[  116.493092]  ret_from_fork+0x79c/0x9d0
+[  116.493096]  ? __pfx_ret_from_fork+0x10/0x10
+[  116.493098]  ? __kasan_check_read+0x11/0x20
+[  116.493101]  ? __switch_to+0x6b1/0xd90
+[  116.493105]  ? __pfx_kthread+0x10/0x10
+[  116.493107]  ret_from_fork_asm+0x1a/0x30
+[  116.493113]  </TASK>
+[  116.493114] Modules linked in: veth tcp_diag inet_diag nf_conntrack_netlink xt_nat snd_seq_dummy snd_hrtimer rfcomm xt_CHECKSUM xt_conntrack ipt_REJECT nf_reject_ipv4 xt_MASQUERADE xfrm_user xfrm_algo xt_tcpudp xt_set ip_set nft_chain_nat nf_nat nf_conntrack nf_defrag_ipv6 nf_defrag_ipv4 xt_addrtype nft_compat x_tables algif_hash algif_skcipher nf_tables af_alg bridge stp llc overlay qrtr bnep binfmt_misc intel_rapl_msr intel_rapl_common snd_hda_codec_conexant snd_hda_codec_atihdmi snd_hda_codec_generic snd_hda_codec_hdmi edac_mce_amd snd_hda_intel snd_hda_codec btusb mt7921e btmtk snd_hda_core mt7921_common btrtl snd_intel_dspcfg kvm_amd nls_iso8859_1 mt792x_lib btbcm snd_intel_sdw_acpi kvm mt76_connac_lib uvcvideo snd_hwdep btintel irqbypass mt76 amdgpu rapl videobuf2_vmalloc bluetooth snd_pcm mac80211 uvc videobuf2_memops snd_seq_midi snd_seq_midi_event amdxdna videobuf2_v4l2 drm_buddy amdxcp videobuf2_common snd_rawmidi amd_pmf drm_panel_backlight_quirks drm_ttm_helper videodev ttm amdtee wmi_bmof mc amd_sfh
+[  116.493178]  snd_seq tee drm_exec cfg80211 drm_suballoc_helper snd_seq_device gpu_sched libarc4 drm_display_helper snd_timer cec snd rc_core i2c_algo_bit soundcore k10temp amd_pmc i2c_piix4 i2c_smbus joydev input_leds mac_hid sch_fq nvme_fabrics efi_pstore hid_multitouch hid_generic gpio_keys aesni_intel gf128mul i2c_hid_acpi nvme i2c_hid hid video nvme_core nvme_keyring nvme_auth ccp wmi soc_button_array serio_raw ppdev lp parport msr tcp_bbr dmi_sysfs autofs4
+[  116.493218] ---[ end trace 0000000000000000 ]---
+[  118.228612] RIP: 0010:cx_suspend+0x54/0xc0 [snd_hda_codec_conexant]
+[  118.228634] Code: 11 00 75 78 48 8b 90 b0 07 00 00 48 b9 00 00 00 00 00 fc ff df 48 8d ba e0 17 00 00 4c 8d 82 e4 17 00 00 48 89 fe 48 c1 ee 03 <0f> b6 0c 0e 84 c9 74 05 80 f9 03 7e 26 8b b2 e0 17 00 00 48 89 c7
+[  118.228639] RSP: 0018:ffffc900033f79c8 EFLAGS: 00010216
+[  118.228647] RAX: ffff88811f8c6000 RBX: ffff88811f8c6000 RCX: dffffc0000000000
+[  118.228652] RDX: 0000000000000000 RSI: 00000000000002fc RDI: 00000000000017e0
+[  118.228656] RBP: ffffc900033f79e0 R08: 00000000000017e4 R09: 0000000000000000
+[  118.228660] R10: 0000000000000000 R11: 0000000000000000 R12: ffff88811f8c6000
+[  118.228664] R13: ffffffffc63c8220 R14: ffffffffc436baa0 R15: ffffffffc436baa0
+[  118.228668] FS:  0000000000000000(0000) GS:ffff8888339cc000(0000) knlGS:0000000000000000
+[  118.228672] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  118.228676] CR2: 00005b1a002b36a0 CR3: 000000069f2cc000 CR4: 0000000000f50ef0
+[  118.228681] PKRU: 55555554
